@@ -1,0 +1,2373 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>新聞日語（一）第7～14課｜期末考互動複習系統</title>
+  <meta name="description" content="郭碧蘭老師《新聞日語（一）》第7～14課期末考單頁互動刷題系統：完整收錄103道小考原題＋35道原文延伸新題、錯題本、選項洗牌、日文發音與課文講義。">
+  <meta property="og:title" content="📰 新聞日語（一）第7～14課｜期末考互動複習系統">
+  <meta property="og:description" content="收錄103題小考原題＋35題原文延伸新題（含第14課室蘭紅葉），支援選項洗牌、自動存檔、錯題重測、日文朗讀與完整講義！">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0c0f16">
+  <style>
+    :root {
+      --bg-main: #0c0f16;
+      --bg-card: #151923;
+      --bg-elevated: #1d2331;
+      --bg-hover: #252d3f;
+      --bg-spoiler: #283044;
+      --border: #283042;
+      --border-strong: #3b4660;
+
+      --text-primary: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --text-muted: #6b7280;
+
+      --primary: #3b82f6;
+      --primary-hover: #2563eb;
+      --primary-soft: rgba(59, 130, 246, 0.15);
+      --primary-border: rgba(59, 130, 246, 0.4);
+
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.14);
+      --success-border: rgba(16, 185, 129, 0.45);
+
+      --danger: #ef4444;
+      --danger-soft: rgba(239, 68, 68, 0.14);
+      --danger-border: rgba(239, 68, 68, 0.45);
+
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.14);
+      --warning-border: rgba(245, 158, 11, 0.42);
+
+      --purple: #a855f7;
+      --purple-soft: rgba(168, 85, 247, 0.15);
+      --purple-border: rgba(168, 85, 247, 0.38);
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 20px;
+
+      --shadow-card: 0 12px 32px -8px rgba(0, 0, 0, 0.55), 0 4px 12px -2px rgba(0, 0, 0, 0.35);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", "Meiryo", "Noto Sans JP", "Microsoft JhengHei", system-ui, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body.no-tts .tts-btn {
+      display: none !important;
+    }
+
+    /* ========================================================================
+       1. 輕量黏性頂部列（IG 內建瀏覽器友善，絕不佔滿手機螢幕）
+       ======================================================================== */
+    .top-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(12, 15, 22, 0.93);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px 8px;
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .header-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .brand-badge {
+      background: var(--primary-soft);
+      color: #93c5fd;
+      border: 1px solid var(--primary-border);
+      font-size: 0.7rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 36px;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+
+    .icon-btn:hover {
+      background: var(--bg-hover);
+      border-color: var(--primary);
+      color: #93c5fd;
+    }
+
+    .icon-btn.primary-tint {
+      background: var(--primary-soft);
+      border-color: var(--primary-border);
+      color: #93c5fd;
+    }
+
+    .progress-compact {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .progress-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .status-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .mini-pill {
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 0.73rem;
+      font-weight: 700;
+    }
+
+    .mini-pill.score {
+      background: var(--success-soft);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.32);
+    }
+
+    .mini-pill.requeue {
+      display: none;
+      background: var(--warning-soft);
+      color: #fbbf24;
+      border: 1px solid var(--warning-border);
+    }
+
+    .mini-pill.requeue.visible {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .progress-bar-bg {
+      width: 100%;
+      height: 6px;
+      background: var(--bg-elevated);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #3b82f6, #60a5fa, #34d399);
+      border-radius: 999px;
+      transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* ========================================================================
+       2. 主容器與雙層篩選控制面板（非固定定位，滑動時自動讓位給題目）
+       ======================================================================== */
+    .main-container {
+      max-width: 860px;
+      margin: 14px auto 68px;
+      padding: 0 14px;
+    }
+
+    .disclaimer-bar {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      border-left: 3px solid var(--warning);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      margin-bottom: 12px;
+      font-size: 0.8rem;
+      color: #fde68a;
+      line-height: 1.5;
+    }
+
+    .filter-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .source-pills {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+    }
+
+    @media (max-width: 560px) {
+      .source-pills {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .btn-label-hide-xs {
+        display: none;
+      }
+    }
+
+    .source-pill {
+      min-height: 40px;
+      padding: 7px 10px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      border: 1.5px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+
+    .source-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .source-pill.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: #93c5fd;
+    }
+
+    .source-pill.mistakes-pill.active {
+      background: var(--danger-soft);
+      border-color: var(--danger);
+      color: #fca5a5;
+    }
+
+    .pill-count {
+      font-size: 0.74rem;
+      opacity: 0.88;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+
+    .filter-row-selects {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 8px;
+    }
+
+    @media (max-width: 520px) {
+      .filter-row-selects {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .select-wrap {
+      position: relative;
+    }
+
+    .styled-select {
+      width: 100%;
+      min-height: 44px;
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 8px 34px 8px 12px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      appearance: none;
+      -webkit-appearance: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .styled-select:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .select-arrow {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+    }
+
+    .filter-row-toggles {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .toggles-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mini-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 36px;
+      padding: 0 11px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      cursor: pointer;
+      user-select: none;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      transition: all 0.18s ease;
+    }
+
+    .mini-switch.active {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: #93c5fd;
+    }
+
+    .switch-dot {
+      width: 30px;
+      height: 17px;
+      background: #374151;
+      border-radius: 999px;
+      position: relative;
+      transition: background 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .mini-switch.active .switch-dot {
+      background: var(--primary);
+    }
+
+    .switch-dot::after {
+      content: "";
+      position: absolute;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: #fff;
+      top: 2px;
+      left: 2px;
+      transition: transform 0.2s ease;
+    }
+
+    .mini-switch.active .switch-dot::after {
+      transform: translateX(13px);
+    }
+
+    .filter-actions-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .subtle-btn {
+      background: transparent;
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      min-height: 34px;
+      transition: all 0.16s ease;
+    }
+
+    .subtle-btn:hover {
+      border-color: var(--primary);
+      color: #93c5fd;
+    }
+
+    .subtle-btn.danger-hover:hover {
+      border-color: var(--danger);
+      color: #fca5a5;
+    }
+
+    /* ========================================================================
+       3. 主舞台卡片與標籤系統
+       ======================================================================== */
+    .stage-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (max-width: 600px) {
+      .stage-card {
+        padding: 16px 14px;
+      }
+    }
+
+    .card-badges-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badges-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: var(--radius-sm);
+    }
+
+    .tag-source-orig {
+      background: rgba(245, 158, 11, 0.16);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.4);
+    }
+
+    .tag-source-new {
+      background: rgba(16, 185, 129, 0.16);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.4);
+    }
+
+    .tag-topic {
+      background: var(--bg-elevated);
+      color: #93c5fd;
+      border: 1px solid rgba(59, 130, 246, 0.28);
+    }
+
+    .tag-redpen {
+      background: var(--danger-soft);
+      color: #fca5a5;
+      border: 1px solid var(--danger-border);
+    }
+
+    .tag-requeue {
+      background: var(--purple-soft);
+      color: #d8b4fe;
+      border: 1px solid var(--purple-border);
+    }
+
+    .tts-btn {
+      background: var(--bg-elevated);
+      color: #93c5fd;
+      border: 1px solid var(--primary-border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      min-height: 32px;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+
+    .tts-btn:hover {
+      background: var(--primary-soft);
+      color: #ffffff;
+    }
+
+    .tts-btn.speaking {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* 題目內底線與強調 */
+    .stage-card u {
+      text-decoration: none;
+      color: #60a5fa;
+      font-weight: 800;
+      border-bottom: 2.5px solid #fbbf24;
+      padding: 0 2px 1px;
+    }
+
+    .src-hl {
+      color: #fbbf24;
+      font-weight: 800;
+      background: rgba(245, 158, 11, 0.16);
+      padding: 0 4px;
+      border-radius: 4px;
+    }
+
+    /* 可折疊閱讀短文區塊（閱讀理解題專用） */
+    .passage-details {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+
+    .passage-details summary {
+      padding: 11px 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #93c5fd;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      list-style: none;
+      user-select: none;
+    }
+
+    .passage-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .passage-details summary::after {
+      content: "展開 ▾";
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    .passage-details[open] summary::after {
+      content: "收合 ▴";
+    }
+
+    .passage-body {
+      padding: 12px 14px 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.94rem;
+      line-height: 1.85;
+      color: var(--text-primary);
+      max-height: 260px;
+      overflow-y: auto;
+      white-space: pre-line;
+    }
+
+    .passage-tools {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    /* ========================================================================
+       4. FLASHCARD 模式
+       ======================================================================== */
+    .flashcard-scene {
+      width: 100%;
+      min-height: 250px;
+      perspective: 1200px;
+      margin-bottom: 16px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .flashcard-inner {
+      position: relative;
+      width: 100%;
+      min-height: 250px;
+      transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+
+    .flashcard-scene.is-flipped .flashcard-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flashcard-face {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      min-height: 250px;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: var(--radius-lg);
+      padding: 40px 20px 44px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border: 2px solid var(--border);
+      background: linear-gradient(145deg, #1b2130, #131722);
+    }
+
+    .flashcard-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(145deg, #1c2538, #141a28);
+      border-color: var(--primary);
+      overflow-y: auto;
+    }
+
+    .face-top-label {
+      position: absolute;
+      top: 12px;
+      left: 14px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .face-top-pill {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: #93c5fd;
+      border: 1px solid var(--primary-border);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .face-flip-hint {
+      position: absolute;
+      bottom: 11px;
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.06);
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+
+    .fc-front-text {
+      font-size: 1.38rem;
+      font-weight: 800;
+      line-height: 1.65;
+      color: var(--text-primary);
+      max-width: 96%;
+    }
+
+    .fc-back-main {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #34d399;
+      line-height: 1.5;
+      margin-bottom: 6px;
+      max-width: 96%;
+    }
+
+    .fc-back-sub {
+      font-size: 0.96rem;
+      color: #93c5fd;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .fc-back-note {
+      font-size: 0.86rem;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.13);
+      border-left: 3px solid var(--warning);
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      max-width: 96%;
+      text-align: left;
+    }
+
+    .fc-back-note.redpen {
+      color: #fecaca;
+      background: var(--danger-soft);
+      border-left-color: var(--danger);
+    }
+
+    /* ========================================================================
+       5. CLOZE 遮罩填空模式
+       ======================================================================== */
+    .cloze-prompt-hint {
+      background: rgba(59, 130, 246, 0.11);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      color: #bfdbfe;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .cloze-box {
+      font-size: 1.18rem;
+      font-weight: 600;
+      line-height: 2.15;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+
+    .spoiler-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      min-width: 112px;
+      padding: 3px 14px;
+      margin: 2px 4px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-spoiler);
+      border: 1.5px dashed var(--primary);
+      color: transparent;
+      position: relative;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 1.05rem;
+      font-weight: 800;
+      vertical-align: middle;
+      transition: all 0.22s ease;
+    }
+
+    .spoiler-btn::after {
+      content: "👆 點擊揭曉";
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #93c5fd;
+      font-size: 0.82rem;
+      font-weight: 700;
+      background: rgba(21, 28, 42, 0.94);
+      border-radius: 6px;
+      transition: opacity 0.2s ease;
+    }
+
+    .spoiler-btn.revealed {
+      background: var(--success-soft);
+      border: 1.5px solid var(--success);
+      color: #34d399;
+      cursor: default;
+    }
+
+    .spoiler-btn.revealed::after {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* ========================================================================
+       6. QUIZ 選擇題模式
+       ======================================================================== */
+    .quiz-question {
+      font-size: 1.16rem;
+      font-weight: 700;
+      line-height: 1.75;
+      margin-bottom: 16px;
+      word-break: break-word;
+    }
+
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .quiz-opt-btn {
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 14px;
+      background: var(--bg-elevated);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      color: var(--text-primary);
+      font-size: 0.98rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+
+    .quiz-opt-btn:hover:not(:disabled) {
+      background: var(--bg-hover);
+      border-color: var(--primary);
+    }
+
+    .quiz-opt-btn:disabled {
+      cursor: default;
+    }
+
+    .quiz-opt-btn.correct {
+      background: var(--success-soft);
+      border-color: var(--success);
+      color: #ecfdf5;
+    }
+
+    .quiz-opt-btn.wrong {
+      background: var(--danger-soft);
+      border-color: var(--danger);
+      color: #fef2f2;
+    }
+
+    .quiz-opt-btn.dimmed {
+      opacity: 0.5;
+    }
+
+    .opt-left {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .opt-letter {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #93c5fd;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .opt-status {
+      font-size: 0.88rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* ========================================================================
+       7. 詳解區 & 可展開原文出處
+       ======================================================================== */
+    .feedback-box {
+      margin-top: 15px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-elevated);
+      border-left: 4px solid var(--primary);
+      animation: fadeSlide 0.22s ease;
+    }
+
+    .feedback-box.correct-fb { border-left-color: var(--success); }
+    .feedback-box.wrong-fb { border-left-color: var(--danger); }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fb-title {
+      font-weight: 800;
+      font-size: 0.96rem;
+      margin-bottom: 5px;
+    }
+
+    .fb-ans {
+      color: #60a5fa;
+      font-weight: 700;
+      font-size: 0.96rem;
+      margin-bottom: 5px;
+    }
+
+    .fb-note {
+      color: #e5e7eb;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .source-ref-details {
+      margin-top: 12px;
+      background: rgba(12, 15, 22, 0.55);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    .source-ref-details summary {
+      padding: 9px 12px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: #93c5fd;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .source-ref-body {
+      padding: 10px 12px 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      line-height: 1.7;
+    }
+
+    .source-ref-jp {
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .source-ref-zh {
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+    }
+
+    /* ========================================================================
+       8. 底部大按鈕群（單手點擊友善）
+       ======================================================================== */
+    .action-bar {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-lg {
+      flex: 1;
+      min-width: 138px;
+      min-height: 50px;
+      padding: 11px 16px;
+      border-radius: var(--radius-md);
+      font-size: 0.94rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover { background: var(--primary-hover); }
+
+    .btn-unfamiliar {
+      background: var(--danger-soft);
+      color: #fca5a5;
+      border-color: var(--danger-border);
+    }
+
+    .btn-unfamiliar:hover {
+      background: rgba(239, 68, 68, 0.24);
+      color: #ffffff;
+    }
+
+    .btn-mastered {
+      background: var(--success-soft);
+      color: #6ee7b7;
+      border-color: var(--success-border);
+    }
+
+    .btn-mastered:hover {
+      background: rgba(16, 185, 129, 0.24);
+      color: #ffffff;
+    }
+
+    .btn-remove-mistake {
+      background: var(--bg-elevated);
+      color: #fbbf24;
+      border-color: var(--warning-border);
+      flex: 0.6;
+    }
+
+    /* ========================================================================
+       9. 結算頁 & 空狀態
+       ======================================================================== */
+    .summary-box {
+      text-align: center;
+      padding: 10px 0 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .score-ring {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, rgba(59, 130, 246, 0.28), rgba(21, 25, 35, 0.95));
+      border: 3px solid var(--primary);
+    }
+
+    .score-num {
+      font-size: 1.9rem;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .score-lbl {
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .stat-tile {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px 6px;
+    }
+
+    .stat-v { font-size: 1.25rem; font-weight: 800; }
+    .stat-d { font-size: 0.74rem; color: var(--text-secondary); }
+
+    .mistake-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 420px;
+      overflow-y: auto;
+      margin-bottom: 16px;
+    }
+
+    .mistake-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--danger);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 16px;
+    }
+
+    /* ========================================================================
+       10. Modal（課文講義 & 題庫速覽）
+       ======================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(6px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      width: 100%;
+      max-width: 840px;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .modal-header {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-elevated);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .modal-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-main);
+      flex-shrink: 0;
+    }
+
+    .tab-btn {
+      width: 100%;
+      min-height: 36px;
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 4px;
+      font-size: clamp(0.68rem, 2.75vw, 0.82rem);
+      font-weight: 700;
+      line-height: 1.25;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .modal-body {
+      padding: 16px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      line-height: 1.75;
+    }
+
+    .handout-section {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .handout-section h4 {
+      color: #60a5fa;
+      font-size: 0.98rem;
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .handout-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+      margin-top: 6px;
+    }
+
+    .handout-table th, .handout-table td {
+      border: 1px solid var(--border);
+      padding: 7px 9px;
+      text-align: left;
+    }
+
+    .handout-table th {
+      background: rgba(59, 130, 246, 0.14);
+      color: #93c5fd;
+    }
+
+    .kbd-hint {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 14px;
+    }
+
+    @media (max-width: 680px) {
+      .kbd-hint { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 輕量頂部列 -->
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="header-top-row">
+        <div class="brand-group">
+          <span class="brand-title">📰 新聞日語 7～14課期末考</span>
+          <span class="brand-badge">郭碧蘭老師教材整理</span>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="icon-btn primary-tint" id="btnOpenHandout">
+            📚<span class="btn-label-hide-xs"> 課文講義</span>
+          </button>
+          <button type="button" class="icon-btn" id="btnOpenOverview">
+            🗂️<span class="btn-label-hide-xs"> 題庫速覽</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="progress-compact">
+        <div class="progress-meta">
+          <span id="progressText">題號進度：第 1 / 138 題</span>
+          <div class="status-pills">
+            <span id="requeuePill" class="mini-pill requeue">🔁 待重測：0</span>
+            <span id="scorePill" class="mini-pill score">🎯 已掌握 0 / 138 (0%)</span>
+          </div>
+        </div>
+        <div class="progress-bar-bg">
+          <div id="progressBarFill" class="progress-bar-fill"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <div class="disclaimer-bar" role="note">
+      ⚠️ <strong>使用須知：</strong>本系統為同學依郭碧蘭老師課堂教材與小考整理之考前複習工具，非正式考卷，僅供自我檢測參考。進度與錯題本會自動儲存在你的裝置上。
+    </div>
+
+    <!-- 雙層篩選控制面板 -->
+    <section class="filter-panel" aria-label="題庫篩選與設定">
+      <div class="source-pills" id="sourcePills">
+        <button type="button" class="source-pill active" data-source="all">
+          🔥 全範圍 <span class="pill-count" id="cntAll">138</span>
+        </button>
+        <button type="button" class="source-pill" data-source="original">
+          📝 小考原題 <span class="pill-count" id="cntOrig">103</span>
+        </button>
+        <button type="button" class="source-pill" data-source="new">
+          ✨ 延伸新題 <span class="pill-count" id="cntNew">35</span>
+        </button>
+        <button type="button" class="source-pill mistakes-pill" data-source="mistakes">
+          📌 我的錯題 <span class="pill-count" id="cntMistakes">0</span>
+        </button>
+      </div>
+
+      <div class="filter-row-selects">
+        <div class="select-wrap">
+          <select id="scopeSelect" class="styled-select" aria-label="選擇課別或考卷範圍">
+            <option value="all">📚 全部課別與考卷（第7～14課）</option>
+            <option value="exam789">📝 考卷：第 7～9 課綜合小考（45題）</option>
+            <option value="exam1013">📝 考卷：第 10～13 課綜合小考（52題）</option>
+            <option value="lesson11ex">📝 練習：第 11 課課堂練習（6題）</option>
+            <option value="L7">🏫 第 7 課：松山國小霸凌重大事態</option>
+            <option value="L8">🐧 第 8 課：萬聖節企鵝散步</option>
+            <option value="L9">📢 第 9 課：各國示威遊行</option>
+            <option value="L10">😷 第 10 課：流感感染人數與防疫</option>
+            <option value="L11">🚨 第 11 課：防災廳成立與緊急要請</option>
+            <option value="L12">🔋 第 12 課：行動電源充電安全</option>
+            <option value="L13">🔐 第 13 課：企業遭不正存取資安事件</option>
+            <option value="L14">🍁 第 14 課：室蘭神社紅葉觀賞期</option>
+          </select>
+          <span class="select-arrow">▼</span>
+        </div>
+
+        <div class="select-wrap">
+          <select id="typeSelect" class="styled-select" aria-label="選擇題型">
+            <option value="all">🎯 全部題型</option>
+            <option value="QUIZ">✅ 選擇題（讀音・文法・閱讀）</option>
+            <option value="FLASHCARD">🗂️ 翻牌卡（翻譯・讀音・簡答）</option>
+            <option value="CLOZE">🕵️ 挖空填空（單字・文法）</option>
+          </select>
+          <span class="select-arrow">▼</span>
+        </div>
+      </div>
+
+      <div class="filter-row-toggles">
+        <div class="toggles-left">
+          <div id="toggleShuffleQ" class="mini-switch" role="switch" aria-checked="false" tabindex="0">
+            <span>🔀 題目亂序</span>
+            <span class="switch-dot"></span>
+          </div>
+          <div id="toggleShuffleOpt" class="mini-switch active" role="switch" aria-checked="true" tabindex="0">
+            <span>🎲 選項洗牌</span>
+            <span class="switch-dot"></span>
+          </div>
+        </div>
+        <div class="filter-actions-right">
+          <button type="button" class="subtle-btn" id="btnResetSession">🔄 重置本輪</button>
+          <button type="button" class="subtle-btn danger-hover" id="btnClearMistakes" style="display:none;">🗑️ 清空錯題本</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 主作答舞台 -->
+    <section id="stageCard" class="stage-card" aria-live="polite"></section>
+
+    <div class="kbd-hint">
+      💡 電腦快捷鍵：翻牌卡按 <b>空白鍵</b> 翻面｜<b>←</b> 還不熟、<b>→ / Enter</b> 已掌握｜選擇題按 <b>1 ~ 5</b> 作答，答完按 <b>Enter</b> 進下一題
+    </div>
+  </main>
+
+  <!-- 課文講義全文 Modal -->
+  <div id="handoutModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="課文與講義全文">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 style="font-size:0.98rem;font-weight:800;">📚 新聞日語（一）第 7～14 課完整講義</h3>
+        <button type="button" class="icon-btn" id="btnCloseHandout">✕ 關閉</button>
+      </div>
+      <div class="modal-tabs" id="handoutTabs"></div>
+      <div id="handoutBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 題庫速覽 Modal -->
+  <div id="overviewModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="題庫速覽">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="overviewTitle" style="font-size:0.98rem;font-weight:800;">🗂️ 當前篩選題庫速覽</h3>
+        <button type="button" class="icon-btn" id="btnCloseOverview">✕ 關閉</button>
+      </div>
+      <div id="overviewBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    /* ========================================================================
+       1. 完整題庫與課文資料（103 道小考原題 + 35 道原文延伸新題 = 138 題）
+       ======================================================================== */
+    const PASSAGES = {"P_78": {"title": "第 7・8 課 綜合閱讀短文（7～9課小考原卷）", "jp": "愛媛県松山市の教育委員会は30日までに、市立小学校でいじめ防止対策推進法に基づく「重大事態」があったとして調査報告書の概要を発表しました。報告書によりますと、去年10月、同級生3人が被害児童の好きな人を探り出そうと、クラスの女子児童を装って放課後に呼び出す偽の手紙を渡しました。手紙を不審に思った母親が問い合わせたことで偽物と分かり、被害児童は翌日から登校できなくなりました。被害児童側は保護者同席での謝罪を希望していましたが、学校側は子ども同士の謝罪にこだわり、「教育委員会も同意している」と事実と異なる説明を行いました。報告書は、学校側の対応が不適切であり、被害児童や保護者により丁寧に寄り添う必要があったとしています。\n\n一方、社会や地域を明るくする話題として、島根県松江市の松江フォーゲルパークでは、毎年10月にハロウィンの飾り付けが園内を彩っています。特に人気を集めているのが、ハロウィン仕様の衣装を着たペンギンの散歩です。飼育員が「1羽を構うと、他のペンギンも『構ってくれ』と嫉妬する」と語る愛らしい姿に、訪れた人々からは笑みがこぼれていました。このイベントは今月いっぱい行われます。", "zh": "愛媛縣松山市教育委員會於30日前公佈調查報告摘要，認定市立小學發生基於《校園霸凌防止對策推進法》的「重大事態」。去年10月，3名同班同學為探聽受害學童喜歡的人，冒充女同學寫假信約放學後見面；母親起疑詢問後發現是假信，受害學童隔日起無法到校。家屬希望家長同席道歉，但校方執著於孩童間自行道歉，並謊稱教委會也同意。報告指出校方應對不當，應更細心關懷受害學童與家長。\n\n另一方面，島根縣松江花鳥園每年10月以萬聖節裝飾點綴園區，最受歡迎的是企鵝穿萬聖節服裝散步；飼育員笑稱照顧一隻其他隻就會吃醋，可愛模樣讓遊客不禁微笑。活動持續到月底。"}, "P_12_SHORT": {"title": "第 12 課 行動電源短文（10～13課小考原卷）", "jp": "モバイルバッテリーの発火事故が相次いでいます。特に気温が高くなる夏場は注意が必要です。リチウムイオン電池は熱に弱い性質があり、事故が集中しています。消費者庁は、かばんの中など熱のこもる場所で充電しないこと、直射日光が当たる場所や車内に放置しないこと、強い衝撃を与えないことに注意を呼びかけています。夏場はいつも以上に電池の減り具合にも気を付けましょう。", "zh": "行動電源起火事故接連發生，特別是氣溫升高的夏季需要留意。鋰離子電池具有不耐熱的特性，因此事故集中發生。消費者廳呼籲：不要在包包內等容易積熱的地方充電、不要放置在陽光直射處或車內、不要給予強烈撞擊。夏季也請比平時更加留意電池電量的消耗情況。"}, "P_L9": {"title": "第 9 課 各國示威遊行（新聞原文）", "jp": "デモの行進が始まりました。デモ隊の先頭にはですね、たくさんの警察官が配備されていて、厳重な態勢が敷かれています。24日のデモにはおよそ41万人が参加し、教育環境の改善や物価高対策などを求めました。先週は略奪や破壊行為が相次いだことから、政府はおよそ7万人の警察官を動員。一部地域でデモを禁止するなど、警戒を強化しました。\n\nパリでは先週と比べれば概ね平和的なデモが行われていましたが、終盤におよそ500人が暴徒化し、警察と衝突しました。政府はこれまでに全国でおよそ1000人を拘束したとしています。一方、イタリアでも各地で物価高などへの抗議デモが行われ、一部が警察と衝突。アルバニアでも不十分な教育制度などを批判するデモが続くなどしています。", "zh": "遊行隊伍開始前進，前方部署大批警力、戒備森嚴。24日約41萬人參與遊行，要求改善教育環境與應對物價高漲。因上週接連發生掠奪與破壞行為，政府動員約7萬名警力並於部分地區禁止遊行以加強警戒。\n\n巴黎與上週相比大致和平，但尾聲約500人演變為暴徒與警方衝突，政府稱全國已拘留約1000人。同時義大利各地也因物價高漲爆發抗議並有部分衝突，阿爾巴尼亞亦持續出現批判教育制度不足的示威。"}, "P_L10": {"title": "第 10 課 流感感染人數（新聞原文）", "jp": "全国のインフルエンザの感染者数は前週に比べてわずかに増加し、1医療機関あたり9.49人となりました。厚生労働省によりますと、今月19日から25日までの1週間に全国の定点医療機関から報告されたインフルエンザの感染者数は、1医療機関あたり9.49人でした。前の週の9.08人からわずかに増加し、前年同時期と比べるとおよそ1.5倍となっています。都道府県別では愛媛県が22.82人と最も多く、ついで沖縄県で17.39人、兵庫県で15.02人となっています。厚労省は外出後の手洗いや咳エチケットなど基本的な感染対策を呼びかけています。", "zh": "全日本流感感染人數較前一週微增，平均每間醫療機構為9.49人。據厚生勞動省統計，本月19日至25日一週內由全國定點醫療機構通報的數字為9.49人，較前一週9.08人微幅增加，與去年同期相比約為1.5倍。各都道府縣以愛媛縣22.82人最多，其次為沖繩縣17.39人、兵庫縣15.02人。厚勞省呼籲落實外出後洗手與咳嗽禮節等基本防疫對策。"}, "P_L11": {"title": "第 11 課 防災廳成立（新聞原文）", "jp": "災害対応を担う司令塔として「防災庁」が2日に発足しました。初代防災大臣に就任した細野豪志大臣は、会見で「国難級の災害が最大のミッション」と述べました。細野豪志防災大臣：「防災庁のDNAに（国難級の）大規模災害を刻み込むことにした。その自覚を持って役割を果たしていきたい。」\n\n「防災庁」は事前防災から復旧・復興までの一連の災害対応を担う司令塔として、発足しました。初代防災大臣に就任した細野大臣は、会見で「国難級の災害を自分事と捉えて備えていただきたい」と話しました。そのうえで「事前防災」の徹底のため、中央省庁と都道府県に加え、全国民に対し「1週間分の水・食料・携帯用トイレなどの備蓄」などを求める「緊急要請」を出しました。", "zh": "作為承擔災害應對總指揮中心的「防災廳」於2日成立。首任防災大臣細野豪志在記者會表示應對國難級災害是最大使命，要將大規模災害刻入防災廳DNA中並懷抱自覺履行職責。防災廳負責從事前防災到復原重建等一連串災害應對。細野大臣呼籲民眾將災害視為切身之事做好準備，並為徹底落實事前防災，除中央省廳與都道府縣外，也向全體國民發出「緊急要請」，要求儲備1週份的水、食料與攜帶式馬桶等物資。"}, "P_L13": {"title": "第 13 課 企業遭不正存取事件（新聞原文）", "jp": "サントリーホールディングスは第三者からの不正アクセスを受け、10万人以上の個人情報が漏えいしたことを発表しました。11月1日までに漏えいが確認されたのは、グループや取引先の企業の従業員などの氏名やメールアドレス、電話番号といった個人情報で、クレジットカードなどの情報は含まれていないとしています。家電量販店大手「ノジマ」はECサイトの管理システムに不正アクセスを受け、氏名やログインIDなどの会員情報、約700万件が流出したことを発表しました。こちらもクレジットカードなどの情報は含まれていないということです。\n\nまた、メール配信サービスを手掛ける「アララ」によりますと、不正アクセスを受け、約7700万件のメールアドレスが流出したということです。さらに、10月28日から30日にかけて、クレジットカード会社になりすました詐欺メールがアララのサーバーを利用して最大713万通送信されていたことを明らかにし、現在サービスを停止しています。", "zh": "三得利控股公布遭第三方不正存取，逾10萬名集團及往來企業員工等人的姓名、信箱、電話外洩，不含信用卡資訊。大型家電量販店「Nojima」電商管理系統遭入侵，約700萬筆會員資料外流，同樣不含信用卡資訊。\n\n此外，經營郵件發送服務的「Arara」遭入侵，約7700萬筆電子郵件外流；且10月28日至30日間，有人利用其伺服器冒充信用卡公司寄出最多713萬封詐騙郵件，目前已暫停服務。"}, "P_L14": {"title": "第 14 課 室蘭神社紅葉正值觀賞期（新聞原文）", "jp": "室蘭市の高台にある神社でヤマモミジやドウダンツツジなどの木々が紅葉し、見頃を迎えています。室蘭市の本輪西八幡神社は、市内を見渡せる高台にあり、“鉄のまち室蘭”の工場群や室蘭港などを眺めることができます。境内では、自生するヤマモミジや、25年ほど前に氏子らによって植えられたドウダンツツジが毎年10月下旬から11月中旬にかけて色づきます。\n\nことしも、今の時期、見頃を迎えていて、黄色やオレンジ色に色づいたヤマモミジの葉が静かに風に揺れていて深まりゆく秋を感じさせます。宮司の中島英司さんは「今ちょうど黄色、オレンジ色、赤色のグラデーションがすばらしい時期なので見に来てほしいです」と話していました。神社によりますと、ヤマモミジは今週いっぱいくらいが見頃で、ドウダンツツジは来週末ごろまで楽しめる見通しだということです。", "zh": "位於室蘭市高台上的神社裡，山楓與燈台杜鵑等樹木正值紅葉最佳觀賞期。本輪西八幡神社位於可俯瞰市區的高台，能眺望「鐵之城室蘭」的工廠群與室蘭港。境內自然生長的山楓，以及約25年前由信眾（氏子）種下的燈台杜鵑，每年10月下旬至11月中旬轉色。\n\n今年此時也正值觀賞期，黃橘色的山楓葉隨風輕搖，讓人感受秋意漸深。宮司中島英司表示現在黃、橘、紅漸層非常美，希望大家來賞楓。神社表示山楓觀賞期約到本週為止，燈台杜鵑則預計可欣賞到下週末左右。"}};
+    const QUESTION_BANK = [{"id": "E789-01", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・單字填充 #1", "question": "教育委員会は、いじめ防止対策推進法に基づく重大事態の調査 {{概要}} を発表した。", "promptHint": "語意：概要、梗概", "answer": "概要（がいよう）", "note": "指大體上的內容、梗概。", "ttsText": "教育委員会は、いじめ防止対策推進法に基づく重大事態の調査 概要 を発表した。", "sourceRef": {"lesson": "L7", "jp": "愛媛県松山市の教育委員会は30日までに、市立小学校でいじめ防止対策推進法に基づく「重大事態」があったとして、調査報告書の【概要】を発表しました。", "zh": "松山市教育委員會於30日前公佈了調查報告摘要。"}}, {"id": "E789-02", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・單字填充 #2", "question": "被害児童の好きな人を探り出そうと、クラスの女子児童を {{装っ}} て手紙を渡した。", "promptHint": "語意：冒充、假裝", "answer": "装っ（よそおっ）", "note": "動詞「装う」，意為假裝、冒充。", "ttsText": "被害児童の好きな人を探り出そうと、クラスの女子児童を 装っ て手紙を渡した。", "sourceRef": {"lesson": "L7", "jp": "同級生3人が、被害児童の好きな人を探り出そうと、クラスの女子児童を【装って】、放課後に呼び出す手紙を渡したということです。", "zh": "3名同班同學為了探聽受害學童喜歡的對象，冒充班上女同學遞交了信件。"}}, {"id": "E789-03", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・單字填充 #3", "question": "不審に思った母親が問い合わせたところ、手紙は {{偽物}} であることが判明した。", "promptHint": "語意：假冒物、偽造物", "answer": "偽物（にせもの）", "note": "意為假冒物、非真品。", "ttsText": "不審に思った母親が問い合わせたところ、手紙は 偽物 であることが判明した。", "sourceRef": {"lesson": "L7", "jp": "手紙を不審に思った母親が、女子児童の家に問い合わせたところ、【偽物】とわかり、被害児童は翌日から学校に通えなくなりました。", "zh": "受害學童的母親察覺信件有異詢問後，證實信件為偽造。"}}, {"id": "E789-04", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・單字填充 #4", "question": "松山市教育委員会は「被害児童や保護者に、より丁寧に {{寄り添う}} 必要があった」と指摘した。", "promptHint": "語意：貼近、關懷陪伴", "answer": "寄り添う（よりそう）", "note": "意為貼近、親近關懷陪伴。", "ttsText": "松山市教育委員会は「被害児童や保護者に、より丁寧に 寄り添う 必要があった」と指摘した。", "sourceRef": {"lesson": "L7", "jp": "「被害児童や保護者に、より丁寧に【寄り添う】必要があった」としています。", "zh": "報告指出「校方本應更細心體貼地陪伴與關懷受害學童及家長」。"}}, {"id": "E789-05", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・單字填充 #5", "question": "松江フォーゲルパークでは、毎年10月、ハロウィンの飾り付けが園内を {{彩り}} ます。", "promptHint": "語意：點綴、裝飾增彩", "answer": "彩り（いろどり） / 彩ります", "note": "動詞「彩る」，意為點綴、增添色彩。", "ttsText": "松江フォーゲルパークでは、毎年10月、ハロウィンの飾り付けが園内を 彩り ます。", "sourceRef": {"lesson": "L8", "jp": "松江市にある松江フォーゲルパークでは、毎年10月、ハロウィンの飾り付けが園内を【彩ります】。", "zh": "松江花鳥園每年10月都會以萬聖節裝飾點綴園區。"}}, {"id": "E789-06", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・單字填充 #6", "question": "観光客の {{目}} を引くのは、ハロウィン仕様の服を着て歩くペンギンの散歩である。", "promptHint": "語意：目光、眼睛", "answer": "目（め）", "note": "慣用句「目を引く」意為吸引目光。", "ttsText": "観光客の 目 を引くのは、ハロウィン仕様の服を着て歩くペンギンの散歩である。", "sourceRef": {"lesson": "L8", "jp": "中でも観光客の【目を引く】のは、ハロウィン仕様の服を着て歩いていく……ペンギンの散歩。", "zh": "其中最吸引觀光客目光的，就是穿著萬聖節款式服裝散步的企鵝。"}}, {"id": "E789-07", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・單字填充 #7", "question": "私が1羽を構うと、他のペンギンも『構ってくれ』と {{嫉妬}} する。", "promptHint": "語意：吃醋、嫉妒", "answer": "嫉妬（しっと）", "note": "意為嫉妒、吃醋。", "ttsText": "私が1羽を構うと、他のペンギンも『構ってくれ』と 嫉妬 する。", "sourceRef": {"lesson": "L8", "jp": "私が1羽を構うとですね、他の子も『構ってくれ』っていう図なんです。【嫉妬】なんです。", "zh": "只要我照顧其中一隻，其他企鵝就會一副『也理理我啦』的樣子，是在吃醋呢。"}}, {"id": "E789-08", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・單字填充 #8", "question": "訪れていた小学生の顔から {{笑み}} がこぼれた。", "promptHint": "語意：笑容", "answer": "笑み（えみ）", "note": "慣用句「笑みがこぼれる」意為流露出笑容。", "ttsText": "訪れていた小学生の顔から 笑み がこぼれた。", "sourceRef": {"lesson": "L8", "jp": "なんとも愛らしいペンギンの散歩。訪れていた小学生からも【笑みがこぼれます】。", "zh": "企鵝散步模樣惹人憐愛，連來訪的小學生也自然流露出笑容。"}}, {"id": "E789-09", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・單字填充 #9", "question": "フランスでは、教育環境の改善や {{物価高}} 対策などを求めて大規模なデモが行われた。", "promptHint": "語意：物價上漲、物價高", "answer": "物価高（ぶっかだか）", "note": "意為物價上漲、物價高漲。", "ttsText": "フランスでは、教育環境の改善や 物価高 対策などを求めて大規模なデモが行われた。", "sourceRef": {"lesson": "L9", "jp": "24日のデモにはおよそ41万人が参加し、教育環境の改善や【物価高】対策などを求めました。", "zh": "24日的遊行約有41萬人參與，要求改善教育環境與提出高物價對策。"}}, {"id": "E789-10", "type": "CLOZE", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・單字填充 #10", "question": "先週は略奪や {{破壊}} 行為が相次いだため、政府は警察官を動員した。", "promptHint": "語意：破壞", "answer": "破壊（はかい）", "note": "「破壊行為」意為破壞行為。", "ttsText": "先週は略奪や 破壊 行為が相次いだため、政府は警察官を動員した。", "sourceRef": {"lesson": "L9", "jp": "先週は略奪や【破壊行為】が相次いだことから、政府はおよそ7万人の警察官を動員。", "zh": "因上週接連發生掠奪與破壞行為，政府動員了約7萬名警力。"}}, {"id": "E789-11", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・漢字讀音 #11", "question": "愛媛県松山市の教育委員会が、いじめ「重大事態」の報告書を<u>公表<\/u>しました。", "options": ["こうひょう", "くひょう", "こうひょ", "ごうひょう"], "answerIndex": 0, "explanation": "「公表」讀作「こうひょう」。", "ttsText": "愛媛県松山市の教育委員会が、いじめ「重大事態」の報告書を公表しました。", "sourceRef": {"lesson": "L7", "jp": "松山市教委がいじめ「重大事態」報告書【公表】", "zh": "松山市教委會公佈霸凌「重大事態」報告書。"}}, {"id": "E789-12", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・漢字讀音 #12", "question": "市立小学校でいじめ防止対策<u>推進<\/u>法に基づく調査が行われた。", "options": ["すいしん", "すいじん", "そくしん", "とうしん"], "answerIndex": 0, "explanation": "「推進」讀作「すいしん」。", "ttsText": "市立小学校でいじめ防止対策推進法に基づく調査が行われた。", "sourceRef": {"lesson": "L7", "jp": "市立小学校でいじめ防止対策【推進】法に基づく「重大事態」があったとして…", "zh": "市立小學發生基於校園霸凌防止對策推進法規定的重大事態。"}}, {"id": "E789-13", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・漢字讀音 #13", "question": "授業が終わった<u>放課後<\/u>に呼び出す手紙を渡した。", "options": ["ほうかご", "ほうかこう", "ほこうご", "はんかご"], "answerIndex": 0, "explanation": "「放課後」讀作「ほうかご」。", "ttsText": "授業が終わった放課後に呼び出す手紙を渡した。", "sourceRef": {"lesson": "L7", "jp": "クラスの女子児童を装って、【放課後】に呼び出す手紙を渡したということです。", "zh": "冒充班上女同學遞交約在放學後見面的信件。"}}, {"id": "E789-14", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・漢字讀音 #14", "question": "子ども同士の謝罪に固執（こだわる）せず、学校側の<u>不適切<\/u>な対応が指摘された。", "options": ["ふてきせつ", "ふてきさつ", "ふてきしょう", "ぶてきせつ"], "answerIndex": 0, "explanation": "「不適切」讀作「ふてきせつ」。", "ttsText": "子ども同士の謝罪に固執（こだわる）せず、学校側の不適切な対応が指摘された。", "sourceRef": {"lesson": "L7", "jp": "報告書では学校側の【不適切】な対応も指摘しています。", "zh": "報告中也指出校方應對上的不當之處。"}}, {"id": "E789-15", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・漢字讀音 #15", "question": "再発防止に向けて、教員の<u>研修<\/u>会で指導を行った。", "options": ["けんしゅう", "けんしゅ", "かんしゅう", "れんしゅう"], "answerIndex": 0, "explanation": "「研修」讀作「けんしゅう」。", "ttsText": "再発防止に向けて、教員の研修会で指導を行った。", "sourceRef": {"lesson": "L7", "jp": "再発防止に向けて松山市教育委員会は、生徒指導主事や校長の【研修】会で指導を行ったということです。", "zh": "為防止再發，教委會在針對主任及校長的研習會上進行指導。"}}, {"id": "E789-16", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・漢字讀音 #16", "question": "デモ隊の先頭には、たくさんの警察官が<u>配備<\/u>された。", "options": ["はいび", "はいい", "はいべ", "ぱいび"], "answerIndex": 0, "explanation": "「配備」讀作「はいび」。", "ttsText": "デモ隊の先頭には、たくさんの警察官が配備された。", "sourceRef": {"lesson": "L9", "jp": "デモ隊の先頭にはですね、たくさんの警察官が【配備】されていて、厳重な態勢が敷かれています。", "zh": "遊行隊伍最前方部署了大批警力，戒備森嚴。"}}, {"id": "E789-17", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・漢字讀音 #17", "question": "厳重な態勢が<u>敷かれて<\/u>います。", "options": ["しかれて", "ふかれて", "かけられて", "おかれて"], "answerIndex": 0, "explanation": "動詞「敷く」的被動形連用形，讀作「しかれて」。", "ttsText": "厳重な態勢が敷かれています。", "sourceRef": {"lesson": "L9", "jp": "たくさんの警察官が配備されていて、厳重な態勢が【敷かれて】います。", "zh": "現場部署了大批警力，佈下嚴密的戒備體系。"}}, {"id": "E789-18", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・漢字讀音 #18", "question": "パリでは<u>概ね<\/u>平和的なデモが行われていた。", "options": ["おおむね", "おおよそ", "たいそう", "おおはば"], "answerIndex": 0, "explanation": "副詞「概ね」讀作「おおむね」，意為大致上。", "ttsText": "パリでは概ね平和的なデモが行われていた。", "sourceRef": {"lesson": "L9", "jp": "パリでは先週と比べれば【概ね】平和的なデモが行われていましたが…", "zh": "巴黎與上週相比大致上進行著和平的示威遊行……"}}, {"id": "E789-19", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・漢字讀音 #19", "question": "デモの終盤に一部の参加者が<u>暴徒<\/u>化した。", "options": ["ぼうと", "ぼうどう", "暴徒（ばくと）", "ぼうしゃ"], "answerIndex": 0, "explanation": "「暴徒」讀作「ぼうと」。", "ttsText": "デモの終盤に一部の参加者が暴徒化した。", "sourceRef": {"lesson": "L9", "jp": "終盤におよそ500人が【暴徒】化し、警察と衝突しました。", "zh": "在遊行尾聲約有500人演變為暴徒，與警方發生衝突。"}}, {"id": "E789-20", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・漢字讀音 #20", "question": "警察はこれまでに全国でおよそ1000人を<u>拘束<\/u>した。", "options": ["こうそく", "きょうそく", "こうさく", "こんそく"], "answerIndex": 0, "explanation": "「拘束」讀作「こうそく」。", "ttsText": "警察はこれまでに全国でおよそ1000人を拘束した。", "sourceRef": {"lesson": "L9", "jp": "政府はこれまでに全国でおよそ1000人を【拘束】したとしています。", "zh": "政府表示迄今已在全國拘留約1000人。"}}, {"id": "E789-21", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・文法選擇 #21", "question": "愛媛県松山市教委は、いじめ防止対策推進法（　　）「重大事態」があったとして報告書を発表した。", "options": ["に基づく", "にかけて", "に沿って", "に反して"], "answerIndex": 0, "explanation": "「名詞＋に基づく」意為「基於……、以……為依據」。", "ttsText": "愛媛県松山市教委は、いじめ防止対策推進法に基づく「重大事態」があったとして報告書を発表した。", "sourceRef": {"lesson": "L7", "jp": "市立小学校でいじめ防止対策推進法【に基づく】「重大事態」があったとして、調査報告書の概要を発表しました。", "zh": "認定發生基於校園霸凌防止對策推進法的重大事態並公佈摘要。"}}, {"id": "E789-22", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・文法選擇 #22", "question": "被害児童の保護者から「状況が改善しない」と連絡を受け、重大事態（　　）認定した。", "options": ["として", "となって", "に応じて", "に際して"], "answerIndex": 0, "explanation": "「名詞＋として」意為「作為……、以……的名義/資格」。", "ttsText": "被害児童の保護者から「状況が改善しない」と連絡を受け、重大事態として認定した。", "sourceRef": {"lesson": "L7", "jp": "被害児童の保護者から「状況が改善しない」と連絡を受け「いじめ重大事態」【として】認定しました。", "zh": "接獲家長通報情況未改善後，正式認定為霸凌重大事態。"}}, {"id": "E789-23", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・文法選擇 #23", "question": "報告書では、学校側が「教育委員会も同意している」と嘘の説明をしたことなどで、保護者が精神的苦痛を受けた（　　）。", "options": ["としています", "にしています", "と見られます", "に限ります"], "answerIndex": 0, "explanation": "「普通形＋としている/としています」在新聞中表示公家機關或報告書「結論認為、指出、表示」。", "ttsText": "報告書では、学校側が「教育委員会も同意している」と嘘の説明をしたことなどで、保護者が精神的苦痛を受けたとしています。", "sourceRef": {"lesson": "L7", "jp": "保護者が精神的苦痛を受けたとして「被害児童や保護者に、より丁寧に寄り添う必要があった」【としています】。", "zh": "報告指出校方應更細心關懷受害學童及家長。"}}, {"id": "E789-24", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・文法選擇 #24", "question": "もしこの防止策を全校で実行に移す（　　）、かなりの予算と研修時間が必要になる。", "options": ["としたら", "とともに", "につれて", "にしたがって"], "answerIndex": 0, "explanation": "「〜としたら」意為「假定/假設……的話」（「〜とする」四大用法之仮定・条件）。", "ttsText": "もしこの防止策を全校で実行に移すとしたら、かなりの予算と研修時間が必要になる。", "sourceRef": {"lesson": "L7", "jp": "例文：この計画を実行に移す【としたら】、多額の予算が必要になる。（第7課「〜とする」文法講義）", "zh": "若假設要將這項計畫付諸實行，將會需要龐大的預算。"}}, {"id": "E789-25", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・文法選擇 #25", "question": "教師が児童のもとへ駆けつけ（　　）とき、すでに事件は収束していた。", "options": ["ようとした", "るとした", "たとした", "ばとした"], "answerIndex": 0, "explanation": "「動詞意向形＋とする/とした」表示「正打算要做……之際」（「〜とする」四大用法之直前の動作）。", "ttsText": "教師が児童のもとへ駆けつけようとしたとき、すでに事件は収束していた。", "sourceRef": {"lesson": "L7", "jp": "例文：電車に乗【ろうとした】とき、ドアが閉まった。（第7課「〜とする」文法講義）", "zh": "正要搭上電車的時候，車門關了起來。"}}, {"id": "E789-26", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・文法選擇 #26", "question": "松江フォーゲルパークでは、毎年10月、ハロウィンの飾り付けが園内（　　）彩ります。", "options": ["を", "に", "で", "へ"], "answerIndex": 0, "explanation": "動詞「彩る」為他動詞，受詞助詞使用「を」（園内を彩る）。", "ttsText": "松江フォーゲルパークでは、毎年10月、ハロウィンの飾り付けが園内を彩ります。", "sourceRef": {"lesson": "L8", "jp": "松江フォーゲルパークでは、毎年10月、ハロウィンの飾り付けが園内【を】彩ります。", "zh": "松江花鳥園每年10月以萬聖節裝飾點綴園區。"}}, {"id": "E789-27", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・文法選擇 #27", "question": "中でも観光客の目を引くのは、ハロウィン（　　）の服を着て歩くペンギンの散歩である。", "options": ["仕様", "様式", "規格", "制度"], "answerIndex": 0, "explanation": "「～仕様」為接尾辭，表示「……款式/規格/設計」。", "ttsText": "中でも観光客の目を引くのは、ハロウィン仕様の服を着て歩くペンギンの散歩である。", "sourceRef": {"lesson": "L8", "jp": "中でも観光客の目を引くのは、ハロウィン【仕様】の服を着て歩いていくペンギンの散歩。", "zh": "其中最吸睛的是穿著萬聖節款式服裝散步的企鵝。"}}, {"id": "E789-28", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・文法選擇 #28", "question": "飼育員が1羽を構うと、他のペンギンも「（　　）くれ」と嫉妬する様子が見られた。", "options": ["構って", "構い", "構われ", "構わせ"], "answerIndex": 0, "explanation": "口語祈使句「動詞て形＋くれ」，「構ってくれ」意為「理理我、關心我」。", "ttsText": "飼育員が1羽を構うと、他のペンギンも「構ってくれ」と嫉妬する様子が見られた。", "sourceRef": {"lesson": "L8", "jp": "私が1羽を構うとですね、他の子も『【構って】くれ』っていう図なんです。嫉妬なんです。", "zh": "我只要理一隻，其他企鵝就會像在說「也理理我啦」，是在吃醋。"}}, {"id": "E789-29", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・文法選擇 #29", "question": "ハロウィンの衣装を着たペンギンの散歩は、今月（　　）行われます。", "options": ["いっぱい", "ごろ", "おきに", "あまり"], "answerIndex": 0, "explanation": "時間接尾辭「今月いっぱい」意為「直到這個月月底為止」。", "ttsText": "ハロウィンの衣装を着たペンギンの散歩は、今月いっぱい行われます。", "sourceRef": {"lesson": "L8", "jp": "ハロウィーンの衣装を着たペンギンの散歩は、今月【いっぱい】行われます。", "zh": "穿著萬聖節服裝的企鵝散步將舉行至本月底為止。"}}, {"id": "E789-30", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・文法選擇 #30", "question": "消防や自治体（　　）と、警察官が全国で約7万人動員されたということです。", "options": ["によりますと", "について言えば", "に言わせれば", "にしてみれば"], "answerIndex": 0, "explanation": "「～によりますと」為新聞引用消息來源的句型，意為「根據……表示」。", "ttsText": "消防や自治体によりますとと、警察官が全国で約7万人動員されたということです。", "sourceRef": {"lesson": "L9", "jp": "報告書など【によりますと】… ／ 政府はおよそ7万人の警察官を動員。", "zh": "新聞標準引述消息來源句型「～によりますと」。"}}, {"id": "E789-31", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・文法選擇 #31", "question": "先週は略奪や破壊行為が相次いだ（　　）、政府は警戒を強化した。", "options": ["ことから", "ものだから", "おかげで", "くせに"], "answerIndex": 0, "explanation": "「～ことから」表示「由於……的事實/緣由」。", "ttsText": "先週は略奪や破壊行為が相次いだことから、政府は警戒を強化した。", "sourceRef": {"lesson": "L9", "jp": "先週は略奪や破壊行為が相次いだ【ことから】、政府はおよそ7万人の警察官を動員。", "zh": "因為上週接連發生掠奪與破壞行為，政府動員約7萬名警察。"}}, {"id": "E789-32", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・文法選擇 #32", "question": "デモ隊の先頭には多くの警察官が配備され、厳重な態勢が（　　）。", "options": ["敷かれています", "敷かせます", "敷きます", "敷かせられます"], "answerIndex": 0, "explanation": "「態勢が敷かれる」為動詞「敷く」之被動形，表示「佈署警戒體勢」。", "ttsText": "デモ隊の先頭には多くの警察官が配備され、厳重な態勢が敷かれています。", "sourceRef": {"lesson": "L9", "jp": "たくさんの警察官が配備されていて、厳重な態勢が【敷かれています】。", "zh": "現場部署了大批警力，佈下嚴密的戒備態勢。"}}, {"id": "E789-33", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・文法選擇 #33", "question": "警察とデモ隊が衝突し、全国でおよそ1000人を拘束した（　　）。", "options": ["としています", "と見ます", "に決めます", "と想います"], "answerIndex": 0, "explanation": "新聞報導表示官方宣布或認定數據的句型「〜としています」。", "ttsText": "警察とデモ隊が衝突し、全国でおよそ1000人を拘束したとしています。", "sourceRef": {"lesson": "L9", "jp": "政府はこれまでに全国でおよそ1000人を拘束した【としています】。", "zh": "政府表示迄今在全國拘留約1000人。"}}, {"id": "E789-34", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・文法選擇 #34", "question": "フランスで大規模な抗議デモが行われる（　　）、イタリアでも物価高への抗議が広がった。", "options": ["一方", "反面", "ついでに", "たとたん"], "answerIndex": 0, "explanation": "連接詞「一方」表示「另一方面 / 與此同時」。", "ttsText": "フランスで大規模な抗議デモが行われる一方、イタリアでも物価高への抗議が広がった。", "sourceRef": {"lesson": "L9", "jp": "【一方】、イタリアでも各地で物価高などへの抗議デモが行われ、一部が警察と衝突。", "zh": "另一方面，義大利各地也舉行抗議高物價的遊行。"}}, {"id": "E789-35", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・文法選擇 #35", "question": "学校側は、被害児童や保護者に対してより丁寧に（　　）姿勢が求められている。", "options": ["寄り添う", "立ち去る", "突っぱねる", "探り出す"], "answerIndex": 0, "explanation": "「寄り添う」意為「貼近、關懷陪伴」。", "ttsText": "学校側は、被害児童や保護者に対してより丁寧に寄り添う姿勢が求められている。", "sourceRef": {"lesson": "L7", "jp": "「被害児童や保護者に、より丁寧に【寄り添う】必要があった」としています。", "zh": "報告指出本應更細心體貼地陪伴與關懷受害學童及家長。"}}, {"id": "E789-36", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・文法選擇 #36", "question": "子ども同士の直接の謝罪（　　）あまり、保護者への適切な対応が後回しになった。", "options": ["にこだわった", "にあきらめた", "に満足した", "にかかわった"], "answerIndex": 0, "explanation": "「～にこだわる」意為「執著於……、拘泥於……」。", "ttsText": "子ども同士の直接の謝罪にこだわったあまり、保護者への適切な対応が後回しになった。", "sourceRef": {"lesson": "L7", "jp": "子ども同士の謝罪【にこだわった】学校側が「教育委員会も同意している」と嘘の説明をした。", "zh": "過度拘泥於孩童間自行道歉的校方做出了不實說明。"}}, {"id": "E789-37", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・文法選擇 #37", "question": "今回の事件は、地域社会や学校全体に大きな影響を（　　）こととなった。", "options": ["与える", "もらう", "納める", "妨げる"], "answerIndex": 0, "explanation": "動詞短語「影響を与える」意為「造成/給予影響」。", "ttsText": "今回の事件は、地域社会や学校全体に大きな影響を与えることとなった。", "sourceRef": {"lesson": "L7", "jp": "新聞高頻搭配「影響を与える」（給予／造成影響）。", "zh": "此事件對地區社會與整體校園造成了重大影響。"}}, {"id": "E789-38", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L9", "topic": "7～9課小考・文法選擇 #38", "question": "警察は治安維持のために、一部地域でのデモ開催を禁止する（　　）、警戒を強めた。", "options": ["などして", "にかけて", "に応じて", "とともに"], "answerIndex": 0, "explanation": "「〜などして」表示列舉作法「進行了……等處置」。", "ttsText": "警察は治安維持のために、一部地域でのデモ開催を禁止するなどして、警戒を強めた。", "sourceRef": {"lesson": "L9", "jp": "一部地域でデモを禁止する【など】、警戒を強化しました。", "zh": "透過在部分地區禁止遊行等作法加強警戒。"}}, {"id": "E789-39", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・文法選擇 #39", "question": "訪れていた子どもたちの顔からは、思わず（　　）がこぼれた。", "options": ["笑み", "怒り", "泣き声", "ため息"], "answerIndex": 0, "explanation": "慣用句「笑みがこぼれる」意為「不自覺流露出笑容」。", "ttsText": "訪れていた子どもたちの顔からは、思わず笑みがこぼれた。", "sourceRef": {"lesson": "L8", "jp": "訪れていた小学生からも【笑み】がこぼれます。", "zh": "連來訪的小學生臉上也自然流露出笑容。"}}, {"id": "E789-40", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・文法選擇 #40", "question": "事故の危険性を考慮し、凍らせたゼリーの提供については慎重に協議すること（　　）。", "options": ["とします", "となります", "にさせます", "と言わせます"], "answerIndex": 0, "explanation": "「〜こととする」表示「決定定為……、列為……規則」（「〜とする」四大用法之決定・見なし）。", "ttsText": "事故の危険性を考慮し、凍らせたゼリーの提供については慎重に協議することとします。", "sourceRef": {"lesson": "L7", "jp": "例文：今回のミスは不問に付すこと【とします】。（第7課「〜とする」文法講義）", "zh": "決定將本次疏失不予追究／決定慎重協議。"}}, {"id": "E789-41", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・閱讀理解 #41", "question": "松山市の小学校で起きた「いじめ重大事態」の直接的なきっかけは何ですか。", "options": ["同級生が被害児童の好きな人を探るため、女子児童を装って偽の手紙を渡したこと", "被害児童が放課後に学校の備品を壊したこと", "保護者が学校側に対して謝罪の受け入れを拒否したこと", "教育委員会が突然学校の指導主事を変更したこと"], "answerIndex": 0, "explanation": "根據文章第二句，起因為同級生3人冒充女同學寫偽造信件探聽受害學童喜歡的人。", "passageKey": "P_78", "ttsText": "松山市の小学校で起きた「いじめ重大事態」の直接的なきっかけは何ですか。", "sourceRef": {"lesson": "L7", "jp": "同級生3人が被害児童の好きな人を探り出そうと、クラスの女子児童を装って放課後に呼び出す偽の手紙を渡しました。", "zh": "3名同班同學為探聽受害學童喜歡的人，冒充班上女同學遞交了約在放學後見面的假信。"}}, {"id": "E789-42", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・閱讀理解 #42", "question": "報告書において、学校側の対応のどの点が「不適切」と指摘されましたか。", "options": ["被害児童の転校手続きを勝手に進めたこと", "子ども同士の謝罪にこだわり、教育委員会が同意していると嘘の説明をしたこと", "加害児童の保護者に対して停学処分を下さなかったこと", "警察への通報を怠り、事件を隠蔽しようとしたこと"], "answerIndex": 1, "explanation": "根據文章內容，學校堅持僅讓學生互相道歉，並不實宣稱教育委員會也同意，因此被報告書認定為應對不適切。", "passageKey": "P_78", "ttsText": "報告書において、学校側の対応のどの点が「不適切」と指摘されましたか。", "sourceRef": {"lesson": "L7", "jp": "学校側は子ども同士の謝罪にこだわり、「教育委員会も同意している」と事実と異なる説明を行いました。", "zh": "校方拘泥於孩童間自行道歉，並做出「教委會也同意」的與事實不符說明。"}}, {"id": "E789-43", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L7", "topic": "7～9課小考・閱讀理解 #43", "question": "報告書の中で、今後の対応や姿勢として強調されている表現はどれですか。", "options": ["被害児童や保護者により丁寧に寄り添う必要がある", "子ども同士の話し合いだけで速やかに解決すべきである", "学校側の説明を保護者に無条件で納得させるべきである", "同様の事件については一切公表を控えるべきである"], "answerIndex": 0, "explanation": "文章明確指出報告書強調「被害児童や保護者により丁寧に寄り添う必要があった（需要更細心體貼地陪伴關懷受害學童及家長）」。", "passageKey": "P_78", "ttsText": "報告書の中で、今後の対応や姿勢として強調されている表現はどれですか。", "sourceRef": {"lesson": "L7", "jp": "報告書は、学校側の対応が不適切であり、被害児童や保護者により丁寧に寄り添う必要があったとしています。", "zh": "報告書指出校方應對不當，本應更細心體貼地關懷受害學童及家長。"}}, {"id": "E789-44", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・閱讀理解 #44", "question": "松江フォーゲルパークで行われているイベントについて、正しいものはどれですか。", "options": ["10月限定で、ペンギンがハロウィン衣装を着て散歩するイベントが毎日行われている", "飼育員がペンギンに餌を与えないように訪問客へ注意を呼びかけている", "ペンギンの散歩は年間を通じて毎週1回だけ開催されている", "訪問客がペンギンの衣装を直接手作りして着せる体験イベントである"], "answerIndex": 0, "explanation": "根據文章第二段，松江花鳥園10月限定舉辦企鵝穿萬聖節服裝散步的活動（至本月底為止）。", "passageKey": "P_78", "ttsText": "松江フォーゲルパークで行われているイベントについて、正しいものはどれですか。", "sourceRef": {"lesson": "L8", "jp": "毎年10月にハロウィンの飾り付けが園内を彩っています。特に人気を集めているのが、ハロウィン仕様の衣装を着たペンギンの散歩です。このイベントは今月いっぱい行われます。", "zh": "每年10月園內有萬聖節裝飾，企鵝穿萬聖節服裝散步大受歡迎，活動持續至月底。"}}, {"id": "E789-45", "type": "QUIZ", "sourceType": "original", "examGroup": "exam789", "lesson": "L8", "topic": "7～9課小考・閱讀理解 #45", "question": "記事中の飼育員の発言「1羽を構うと、他のペンギンも『構ってくれ』と嫉妬する」から読み取れるペンギンの様子として最も適切なものはどれですか。", "options": ["飼育員の関心を引こうとして互いにやきもちを焼く愛らしい様子", "ハロウィンの衣装が重すぎて歩くのを嫌がっている様子", "訪問客の多さに驚いて互いに攻撃し合っている様子", "散歩の時間が長すぎて疲れ切っている様子"], "answerIndex": 0, "explanation": "飼育員的描述生動反映了企鵝爭相吸引照顧、互相吃醋的可愛互動模樣。", "passageKey": "P_78", "ttsText": "記事中の飼育員の発言「1羽を構うと、他のペンギンも『構ってくれ』と嫉妬する」から読み取れるペンギンの様子として最も適切なものはどれですか。", "sourceRef": {"lesson": "L8", "jp": "飼育員が「1羽を構うと、他のペンギンも『構ってくれ』と嫉妬する」と語る愛らしい姿に、訪れた人々からは笑みがこぼれていました。", "zh": "飼育員形容企鵝會互相爭寵吃醋，這副可愛模樣讓遊客不禁展露微笑。"}}, {"id": "L11-01", "type": "QUIZ", "sourceType": "original", "examGroup": "lesson11ex", "lesson": "L11", "topic": "第11課練習問題・問1", "question": "災害対応を担う司令塔（　　）「防災庁」が発足しました。", "options": ["について", "として", "に限って", "にかけて"], "answerIndex": 1, "explanation": "「名詞 ＋ として」表示「作為……（身分、資格、役割）」。即「作為災害應對總指揮中心成立防災廳」。", "ttsText": "災害対応を担う司令塔として「防災庁」が発足しました。", "sourceRef": {"lesson": "L11", "jp": "災害対応を担う司令塔【として】「防災庁」が2日に発足しました。", "zh": "作為承擔災害應對總指揮中心的「防災廳」於2日成立。"}}, {"id": "L11-02", "type": "QUIZ", "sourceType": "original", "examGroup": "lesson11ex", "lesson": "L11", "topic": "第11課練習問題・問2", "question": "地域の安全と復興を（　　）重要（じゅうよう）な役割を果たしていきたい。", "options": ["担（にな）う", "招（まね）く", "補（おぎな）う", "阻（はば）む"], "answerIndex": 0, "explanation": "「（責任や役割などを）担う」意為「承擔、肩負」。※ ②招く（造成）、③補う（補充）、④阻む（阻礙）。", "ttsText": "地域の安全と復興を担う重要（じゅうよう）な役割を果たしていきたい。", "sourceRef": {"lesson": "L11", "jp": "災害対応を【担う】司令塔として「防災庁」が2日に発足しました。", "zh": "作為承擔災害應對的總指揮中心成立。"}}, {"id": "L11-03", "type": "QUIZ", "sourceType": "original", "examGroup": "lesson11ex", "lesson": "L11", "topic": "第11課練習問題・問3", "question": "大規模災害のリスクを他人事（ひとごと）ではなく、（　　）と捉（とら）えて備えることが大切です。", "options": ["自分事（じぶんごと）", "自覚（じかく）", "個人差（こじんさ）", "事前（じぜん）"], "answerIndex": 0, "explanation": "「他人事（事不關己）」的反義詞為「自分事（切身相關之事）」。「自分事と捉える」是新聞高頻慣用表現。", "ttsText": "大規模災害のリスクを他人事（ひとごと）ではなく、自分事と捉（とら）えて備えることが大切です。", "sourceRef": {"lesson": "L11", "jp": "「国難級の災害を【自分事と捉えて】備えていただきたい」と話しました。", "zh": "希望大家將國難級災害視為切身相關之事並做好準備。"}}, {"id": "L11-04", "type": "QUIZ", "sourceType": "original", "examGroup": "lesson11ex", "lesson": "L11", "topic": "第11課練習問題・問4", "question": "まずは日頃の防災意識を高める。（　　）、緊急要請として1週間分の備蓄を求める。", "options": ["そのうえで", "それに対して", "にもかかわらず", "それどころか"], "answerIndex": 0, "explanation": "「A。そのうえでB」表示「在完成A的基礎之上，進一步進行B」。", "ttsText": "まずは日頃の防災意識を高める。そのうえで、緊急要請として1週間分の備蓄を求める。", "sourceRef": {"lesson": "L11", "jp": "【そのうえで】「事前防災」の徹底のため…「緊急要請」を出しました。", "zh": "在此基礎之上，為了徹底落實事前防災，發布了緊急要請。"}}, {"id": "L11-05", "type": "QUIZ", "sourceType": "original", "examGroup": "lesson11ex", "lesson": "L11", "topic": "第11課練習問題・問5", "question": "政府は行政機関だけでなく、全国民（　　）備蓄の徹底を呼びかけた。", "options": ["に沿（そ）って", "に基（もと）づいて", "に対（たい）し", "に応（おう）じて"], "answerIndex": 2, "explanation": "「名詞 ＋ に対し（て）」表示「針對……、向……（對象）」。", "ttsText": "政府は行政機関だけでなく、全国民に対し備蓄の徹底を呼びかけた。", "sourceRef": {"lesson": "L11", "jp": "中央省庁と都道府県に加え、全国民【に対し】…「緊急要請」を出しました。", "zh": "除了中央各部會與都道府縣，也向全體國民發布了緊急要請。"}}, {"id": "L11-06", "type": "QUIZ", "sourceType": "original", "examGroup": "lesson11ex", "lesson": "L11", "topic": "第11課練習問題・問6", "question": "各自で水や食料の備蓄を行なって（　　）たいと考えております。", "options": ["差し上げ", "いただき", "くだされ", "たまわり"], "answerIndex": 1, "explanation": "「動詞て形 ＋ いただく ＋ たい」表示客氣地請求「希望對方為我們做某事」。", "ttsText": "各自で水や食料の備蓄を行なっていただきたいと考えております。", "sourceRef": {"lesson": "L11", "jp": "「国難級の災害を自分事と捉えて備えて【いただきたい】」と話しました。", "zh": "希望大家將國難級災害視為切身相關之事並做好準備。"}}, {"id": "E1013-01", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・單字中翻日 #1", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "流感感染人數", "backMain": "インフルエンザ感染者数", "backSub": "インフルエンザかんせんしゃすう（或：インフルエンザの感染者数）", "note": "", "redCorrection": false, "ttsText": "インフルエンザ感染者数", "sourceRef": {"lesson": "L10", "jp": "全国の【インフルエンザの感染者数】は前週に比べてわずかに増加し…", "zh": "全日本流感感染人數較前一週微幅增加。"}}, {"id": "E1013-02", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・單字中翻日 #2", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "微幅增加", "backMain": "微増", "backSub": "びぞう", "note": "✏️ 原卷寫錯紅筆訂正處", "redCorrection": true, "ttsText": "微増", "sourceRef": {"lesson": "L10", "jp": "1医療機関あたり9.49人で前週から【微増】", "zh": "平均每個醫療機構為9.49人，較前一週微幅增加。"}}, {"id": "E1013-03", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・單字中翻日 #3", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "指定醫療機構", "backMain": "定点医療機関", "backSub": "ていてんいりょうきかん（※ 原卷寫「指定医療機関」老師亦給分）", "note": "", "redCorrection": false, "ttsText": "定点医療機関", "sourceRef": {"lesson": "L10", "jp": "全国の【定点医療機関】から報告されたインフルエンザの感染者数は…", "zh": "由全日本指定（定點）醫療機構所通報的流感感染人數。"}}, {"id": "E1013-04", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・單字中翻日 #4", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "防災廳成立／啟動", "backMain": "防災庁発足", "backSub": "ぼうさいちょうほっそく（或：防災庁が発足する）", "note": "", "redCorrection": false, "ttsText": "防災庁発足", "sourceRef": {"lesson": "L11", "jp": "災害対応を担う司令塔として「【防災庁】」が2日に【発足】しました。", "zh": "作為災害應對總指揮中心的「防災廳」於2日正式成立。"}}, {"id": "E1013-05", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・單字中翻日 #5", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "儲備（物資）", "backMain": "備蓄", "backSub": "びちく", "note": "", "redCorrection": false, "ttsText": "備蓄", "sourceRef": {"lesson": "L11", "jp": "「1週間分の水・食料・携帯用トイレなどの【備蓄】」などを求める「緊急要請」を出しました。", "zh": "要求儲備1週份的水、食物及攜帶式馬桶等物資。"}}, {"id": "E1013-06", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・單字中翻日 #6", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "鋰離子電池", "backMain": "リチウムイオン電池", "backSub": "リチウムイオンでんち", "note": "", "redCorrection": false, "ttsText": "リチウムイオン電池", "sourceRef": {"lesson": "L12", "jp": "実は、【リチウムイオン電池】は、熱に弱い性質があり、事故が集中しています。", "zh": "其實，鋰離子電池有不耐熱的特性，因此事故集中發生。"}}, {"id": "E1013-07", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・單字中翻日 #7", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "陽光直射", "backMain": "直射日光", "backSub": "ちょくしゃにっこう", "note": "", "redCorrection": false, "ttsText": "直射日光", "sourceRef": {"lesson": "L12", "jp": "【直射日光】が当たる場所や車内などに放置しない！", "zh": "不要放置在陽光直射處或車內！"}}, {"id": "E1013-08", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・單字中翻日 #8", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "強烈撞擊", "backMain": "強い衝撃", "backSub": "つよいしょうげき", "note": "", "redCorrection": false, "ttsText": "強い衝撃", "sourceRef": {"lesson": "L12", "jp": "落下など【強い衝撃】を与えない！", "zh": "不要讓它掉落或受到強烈撞擊！"}}, {"id": "E1013-09", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L13", "topic": "10～13課小考・單字中翻日 #9", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "個人資料外洩", "backMain": "個人情報漏えい", "backSub": "こじんじょうほうろうえい", "note": "", "redCorrection": false, "ttsText": "個人情報漏えい", "sourceRef": {"lesson": "L13", "jp": "サントリーHD不正アクセス被害 10万人超の【個人情報漏えい】", "zh": "三得利控股遭不正存取，逾10萬人個人資料外洩。"}}, {"id": "E1013-10", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L13", "topic": "10～13課小考・單字中翻日 #10", "frontLabel": "中翻日・請說出或默寫日文", "target": "中翻日", "front": "冒充信用卡公司", "backMain": "クレジットカード会社になりすます", "backSub": "クレジットカードがいしゃになりすます", "note": "※ 原卷寫「クレジットカード会社を充てる」老師未扣分，標準用法為「なりすます」", "redCorrection": false, "ttsText": "クレジットカード会社になりすます", "sourceRef": {"lesson": "L13", "jp": "【クレジットカード会社になりすました】詐欺メールが…送信されていた", "zh": "冒充信用卡公司的詐騙郵件曾被寄出。"}}, {"id": "E1013-11", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・單字日翻中 #1", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "咳エチケット", "backMain": "咳嗽禮節", "backSub": "讀音：せきえちけっと", "note": "✏️ 原卷寫錯紅筆訂正處", "redCorrection": true, "ttsText": "咳エチケット", "sourceRef": {"lesson": "L10", "jp": "厚労省は外出後の手洗いや【咳エチケット】など基本的な感染対策を呼びかけています。", "zh": "厚勞省呼籲落實外出後洗手與咳嗽禮節等基本防疫措施。"}}, {"id": "E1013-12", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・單字日翻中 #2", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "前年同時期", "backMain": "去年同期（前一年同一時期）", "backSub": "讀音：ぜんねんどうじき", "note": "", "redCorrection": false, "ttsText": "前年同時期", "sourceRef": {"lesson": "L10", "jp": "【前年同時期】と比べるとおよそ1.5倍となっています。", "zh": "與去年同期相比大約為1.5倍。"}}, {"id": "E1013-13", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・單字日翻中 #3", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "司令塔", "backMain": "總指揮中心、司令塔", "backSub": "讀音：しれいとう", "note": "", "redCorrection": false, "ttsText": "司令塔", "sourceRef": {"lesson": "L11", "jp": "災害対応を担う【司令塔】として「防災庁」が2日に発足しました。", "zh": "作為承擔災害應對總指揮中心的「防災廳」於2日成立。"}}, {"id": "E1013-14", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・單字日翻中 #4", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "復旧・復興", "backMain": "復原、重建（設施修復・災後重建）", "backSub": "讀音：ふっきゅう・ふっこう", "note": "", "redCorrection": false, "ttsText": "復旧・復興", "sourceRef": {"lesson": "L11", "jp": "事前防災から【復旧・復興】までの一連の災害対応を担う司令塔として、発足しました。", "zh": "承擔從事前防災到復原、重建等一連串災害應對。"}}, {"id": "E1013-15", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・單字日翻中 #5", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "自分事", "backMain": "與自己切身相關的事（自己的事情）", "backSub": "讀音：じぶんごと", "note": "反義詞：他人事（ひとごと）", "redCorrection": false, "ttsText": "自分事", "sourceRef": {"lesson": "L11", "jp": "「国難級の災害を【自分事】と捉えて備えていただきたい」と話しました。", "zh": "希望大家能將國難級災害視為與自己切身相關的事。"}}, {"id": "E1013-16", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・單字日翻中 #6", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "発火事故", "backMain": "起火事故", "backSub": "讀音：はっかじこ", "note": "", "redCorrection": false, "ttsText": "発火事故", "sourceRef": {"lesson": "L12", "jp": "モバイルバッテリーの【発火事故】が相次いでいます。", "zh": "行動電源起火事故接連發生。"}}, {"id": "E1013-17", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・單字日翻中 #7", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "運転見合わせ", "backMain": "暫停行駛（暫停營運）", "backSub": "讀音：うんてんみあわせ", "note": "✏️ 原卷寫錯紅筆訂正處", "redCorrection": true, "ttsText": "運転見合わせ", "sourceRef": {"lesson": "L12", "jp": "モバイルバッテリーから煙があがり、全線で一時【運転見合わせ】に。", "zh": "行動電源冒煙，整條路線一度暫停行駛。"}}, {"id": "E1013-18", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・單字日翻中 #8", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "直射日光", "backMain": "陽光直射（直射日光）", "backSub": "讀音：ちょくしゃにっこう", "note": "", "redCorrection": false, "ttsText": "直射日光", "sourceRef": {"lesson": "L12", "jp": "【直射日光】が当たる場所や車内などに放置しない！", "zh": "不要放置在陽光直射處或車內！"}}, {"id": "E1013-19", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L13", "topic": "10～13課小考・單字日翻中 #9", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "取引先", "backMain": "交易對象、往來客戶／廠商", "backSub": "讀音：とりひきさき", "note": "", "redCorrection": false, "ttsText": "取引先", "sourceRef": {"lesson": "L13", "jp": "グループや【取引先】の企業の従業員などの氏名やメールアドレス…", "zh": "集團及交易對象企業員工等人的姓名與電子郵件。"}}, {"id": "E1013-20", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L13", "topic": "10～13課小考・單字日翻中 #10", "frontLabel": "日翻中・請說出中文意思", "target": "日翻中", "front": "詐欺メール", "backMain": "詐騙郵件", "backSub": "讀音：さぎメール", "note": "", "redCorrection": false, "ttsText": "詐欺メール", "sourceRef": {"lesson": "L13", "jp": "クレジットカード会社になりすました【詐欺メール】が…最大713万通送信されていた", "zh": "冒充信用卡公司的詐騙郵件最多被寄出713萬封。"}}, {"id": "E1013-21", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・漢字讀音 #1", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "厚生労働省", "backMain": "こうせいろうどうしょう", "backSub": "中譯：厚生勞動省（簡稱：厚労省）", "note": "", "ttsText": "厚生労働省", "sourceRef": {"lesson": "L10", "jp": "【厚生労働省】によりますと、全国の定点医療機関から報告された…", "zh": "根據厚生勞動省表示……"}}, {"id": "E1013-22", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・漢字讀音 #2", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "都道府県", "backMain": "とどうふけん", "backSub": "中譯：都道府縣", "note": "", "ttsText": "都道府県", "sourceRef": {"lesson": "L10", "jp": "【都道府県】別では愛媛県が22.82人と最も多く…", "zh": "若按都道府縣來看，愛媛縣最多。"}}, {"id": "E1013-23", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・漢字讀音 #3", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "備蓄", "backMain": "びちく", "backSub": "中譯：儲備、備蓄", "note": "", "ttsText": "備蓄", "sourceRef": {"lesson": "L11", "jp": "1週間分の水・食料・携帯用トイレなどの【備蓄】", "zh": "儲備1週份的水、食物及攜帶式馬桶等物資。"}}, {"id": "E1013-24", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・漢字讀音 #4", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "就任", "backMain": "しゅうにん", "backSub": "中譯：就任、上任", "note": "", "ttsText": "就任", "sourceRef": {"lesson": "L11", "jp": "初代防災大臣に【就任】した細野豪志大臣は…", "zh": "就任首任防災大臣的細野豪志大臣。"}}, {"id": "E1013-25", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・漢字讀音 #5", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "相次ぐ", "backMain": "あいつぐ", "backSub": "中譯：接連發生、相繼出現", "note": "", "ttsText": "相次ぐ", "sourceRef": {"lesson": "L12", "jp": "モバイルバッテリーの発火事故が【相次いで】います。", "zh": "行動電源起火事故接連發生。"}}, {"id": "E1013-26", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・漢字讀音 #6", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "持ち込み", "backMain": "もちこみ", "backSub": "中譯：攜帶（物品進入）", "note": "", "ttsText": "持ち込み", "sourceRef": {"lesson": "L12", "jp": "航空機でも、モバイルバッテリーの【持ち込み】を1人2個までに制限。", "zh": "飛機也限制每人最多攜帶2個行動電源。"}}, {"id": "E1013-27", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・漢字讀音 #7", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "衝撃", "backMain": "しょうげき", "backSub": "中譯：衝擊、撞擊", "note": "", "ttsText": "衝撃", "sourceRef": {"lesson": "L12", "jp": "落下など強い【衝撃】を与えない！", "zh": "不要讓它掉落或受到強烈撞擊！"}}, {"id": "E1013-28", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L13", "topic": "10～13課小考・漢字讀音 #8", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "漏えい", "backMain": "ろうえい", "backSub": "中譯：洩漏、外洩", "note": "", "ttsText": "漏えい", "sourceRef": {"lesson": "L13", "jp": "10万人以上の個人情報が【漏えい】したことを発表しました。", "zh": "公布超過10萬人的個人資料外洩。"}}, {"id": "E1013-29", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L13", "topic": "10～13課小考・漢字讀音 #9", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "従業員", "backMain": "じゅうぎょういん", "backSub": "中譯：員工", "note": "", "ttsText": "従業員", "sourceRef": {"lesson": "L13", "jp": "グループや取引先の企業の【従業員】などの氏名やメールアドレス…", "zh": "集團及交易對象企業員工等人的姓名與信箱。"}}, {"id": "E1013-30", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L13", "topic": "10～13課小考・漢字讀音 #10", "frontLabel": "漢字讀音・請寫/念出平假名", "target": "平假名讀音", "front": "明らかにする", "backMain": "あきらかにする", "backSub": "中譯：查明、揭露、明確說明", "note": "", "ttsText": "明らかにする", "sourceRef": {"lesson": "L13", "jp": "詐欺メールが最大713万通送信されていたことを【明らかにし】…", "zh": "揭露曾寄出最多713萬封詐騙郵件一事。"}}, {"id": "E1013-31", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・片語配對 #1", "question": "【片語配對】選出對應「接連發生」的日文片語：", "options": ["～に比べて", "～によりますと", "～を担う", "～に対し", "～が相次ぐ"], "answerIndex": 4, "explanation": "「～が相次ぐ（あいつぐ）」意為「接連發生、相繼出現」（原卷配對：E）。", "ttsText": "が相次ぐ", "sourceRef": {"lesson": "L12", "jp": "モバイルバッテリーの発火事故【が相次いで】います。", "zh": "行動電源起火事故接連發生。"}}, {"id": "E1013-32", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・片語配對 #2", "question": "【片語配對】選出對應「承擔……」的日文片語：", "options": ["～に比べて", "～によりますと", "～を担う", "～に対し", "～が相次ぐ"], "answerIndex": 2, "explanation": "「～を担う（になう）」意為「擔負、承擔（責任、角色）」（原卷配對：C）。", "ttsText": "を担う", "sourceRef": {"lesson": "L11", "jp": "災害対応【を担う】司令塔として「防災庁」が2日に発足しました。", "zh": "作為承擔災害應對總指揮中心的「防災廳」成立。"}}, {"id": "E1013-33", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・片語配對 #3", "question": "【片語配對】選出對應「根據……／據……表示」的日文片語：", "options": ["～に比べて", "～によりますと", "～を担う", "～に対し", "～が相次ぐ"], "answerIndex": 1, "explanation": "「～によりますと」為新聞引述消息來源句型，意為「根據……表示」（原卷配對：B）。", "ttsText": "によりますと", "sourceRef": {"lesson": "L10", "jp": "厚生労働省【によりますと】、1医療機関あたり9.49人でした。", "zh": "根據厚生勞動省表示，平均每間醫療機構為9.49人。"}}, {"id": "E1013-34", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・片語配對 #4", "question": "【片語配對】選出對應「與……相比」的日文片語：", "options": ["～に比べて", "～によりますと", "～を担う", "～に対し", "～が相次ぐ"], "answerIndex": 0, "explanation": "「～に比べて（にくらべて）」意為「與……相比」（原卷配對：A）。", "ttsText": "に比べて", "sourceRef": {"lesson": "L10", "jp": "全国のインフルエンザの感染者数は前週【に比べて】わずかに増加し…", "zh": "全日本流感感染人數較前一週微幅增加。"}}, {"id": "E1013-35", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・片語配對 #5", "question": "【片語配對】選出對應「對……／向……」的日文片語：", "options": ["～に比べて", "～によりますと", "～を担う", "～に対し", "～が相次ぐ"], "answerIndex": 3, "explanation": "「～に対し（たいし）」意為「針對……、向……」（原卷配對：D）。", "ttsText": "に対し", "sourceRef": {"lesson": "L11", "jp": "全国民【に対し】「1週間分の水・食料…」などを求める「緊急要請」を出しました。", "zh": "向全體國民發出要求儲備物資的緊急要請。"}}, {"id": "E1013-36", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・文法選擇 #1", "question": "前週（　　）感染者数はわずかに増加しました。", "options": ["に比べて", "に対し", "にかけて", "として"], "answerIndex": 0, "explanation": "「～に比べて」表示「與……相比」。", "ttsText": "前週に比べて感染者数はわずかに増加しました。", "sourceRef": {"lesson": "L10", "jp": "全国のインフルエンザの感染者数は前週【に比べて】わずかに増加し…", "zh": "全日本流感感染人數較前一週微幅增加。"}}, {"id": "E1013-37", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・文法選擇 #2", "question": "防災庁は災害対応を担う司令塔（　　）発足しました。", "options": ["について", "として", "までに", "によって"], "answerIndex": 1, "explanation": "「名詞＋として」表示「作為……（身分/功能定位）」。", "ttsText": "防災庁は災害対応を担う司令塔として発足しました。", "sourceRef": {"lesson": "L11", "jp": "災害対応を担う司令塔【として】「防災庁」が2日に発足しました。", "zh": "作為承擔災害應對總指揮中心的「防災廳」成立。"}}, {"id": "E1013-38", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・文法選擇 #3", "question": "夏場は電池の減り具合にいつも（　　）気を付けましょう。", "options": ["以上に", "までに", "に対し", "といった"], "answerIndex": 0, "explanation": "「名詞＋以上に」表示「比……更加」。「いつも以上に」意為「比平時更加」。", "ttsText": "夏場は電池の減り具合にいつも以上に気を付けましょう。", "sourceRef": {"lesson": "L12", "jp": "夏場はいつも【以上に】、電池の減り具合に気を付けましょう。", "zh": "夏季請比平時更加留意電池電量的消耗情況。"}}, {"id": "E1013-39", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L13", "topic": "10～13課小考・文法選擇 #4", "question": "10月28日から30日（　　）、詐欺メールが送信されていました。", "options": ["に比べて", "にかけて", "として", "に対し"], "answerIndex": 1, "explanation": "「～から～にかけて」表示「從……到……這段期間」。", "ttsText": "10月28日から30日にかけて、詐欺メールが送信されていました。", "sourceRef": {"lesson": "L13", "jp": "10月28日から30日【にかけて】、クレジットカード会社になりすました詐欺メールが…", "zh": "10月28日至30日期間，曾有冒充信用卡公司的詐騙郵件被寄出。"}}, {"id": "E1013-40", "type": "QUIZ", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・文法選擇 #5", "question": "政府は全国民（　　）備蓄を求める緊急要請を出しました。", "options": ["に対し", "に弱い", "につれて", "に比べて"], "answerIndex": 0, "explanation": "「名詞＋に対し」表示「針對……、向……（對象）」。", "ttsText": "政府は全国民に対し備蓄を求める緊急要請を出しました。", "sourceRef": {"lesson": "L11", "jp": "全国民【に対し】「1週間分の水・食料・携帯用トイレなどの備蓄」などを求める「緊急要請」を出しました。", "zh": "向全體國民發布了要求儲備物資的緊急要請。"}}, {"id": "E1013-41", "type": "CLOZE", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・文法填空 #6", "question": "モバイルバッテリーの発火事故が {{相次いで}} います。", "promptHint": "中文提示：行動電源起火事故接連發生。", "answer": "相次いで（あいついで）", "note": "動詞「相次ぐ」て形＋います，表示事件接連不斷發生。", "redCorrection": false, "ttsText": "モバイルバッテリーの発火事故が 相次いで います。", "sourceRef": {"lesson": "L12", "jp": "モバイルバッテリーの発火事故が【相次いで】います。", "zh": "行動電源起火事故接連發生。"}}, {"id": "E1013-42", "type": "CLOZE", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・文法填空 #7", "question": "国難級の災害に {{備えていただき}} たいです。", "promptHint": "中文提示：希望大家做好國難等級災害的準備。", "answer": "備えていただき", "note": "✏️ 原卷寫錯紅筆訂正處（「～ていただきたい」表示客氣地希望對方做某事）", "redCorrection": true, "ttsText": "国難級の災害に 備えていただき たいです。", "sourceRef": {"lesson": "L11", "jp": "「国難級の災害を自分事と捉えて【備えていただきたい】」と話しました。", "zh": "希望大家能將國難級災害視為切身之事並做好準備。"}}, {"id": "E1013-43", "type": "CLOZE", "sourceType": "original", "examGroup": "exam1013", "lesson": "L13", "topic": "10～13課小考・文法填空 #8", "question": "カードなどの情報は {{含まれていない}} ということです。", "promptHint": "中文提示：資料不包含信用卡等資訊。", "answer": "含まれていない（ふくまれていない）", "note": "動詞「含む」被動否定狀態「含まれていない」。", "redCorrection": false, "ttsText": "カードなどの情報は 含まれていない ということです。", "sourceRef": {"lesson": "L13", "jp": "クレジットカードなどの情報は【含まれていない】としています。", "zh": "公司表示，資料不包含信用卡等資訊。"}}, {"id": "E1013-44", "type": "CLOZE", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・文法填空 #9", "question": "かばんの中など熱の {{こもる}} 場所で充電しないでください。", "promptHint": "中文提示：不要在包包裡等容易積熱的地方充電。", "answer": "こもる", "note": "「熱がこもる」表示熱氣散不出去、積聚；修飾名詞「場所」時主格助詞「が」可轉為「の」。", "redCorrection": false, "ttsText": "かばんの中など熱の こもる 場所で充電しないでください。", "sourceRef": {"lesson": "L12", "jp": "かばんの中など熱の【こもる】場所で充電しない！", "zh": "不要在包包內等容易悶熱的地方充電！"}}, {"id": "E1013-45", "type": "CLOZE", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・文法填空 #10", "question": "災害を {{自分事}} と捉える。", "promptHint": "中文提示：將災害視為與自己切身相關的事。", "answer": "自分事（じぶんごと）", "note": "慣用表現「自分事と捉える」（視為切身相關之事）。", "redCorrection": false, "ttsText": "災害を 自分事 と捉える。", "sourceRef": {"lesson": "L11", "jp": "「国難級の災害を【自分事】と捉えて備えていただきたい」と話しました。", "zh": "希望大家將國難級災害視為與自己切身相關的事並做好準備。"}}, {"id": "E1013-46", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L10", "topic": "10～13課小考・句子翻譯 #1", "frontLabel": "日翻中・請翻譯成自然繁體中文", "target": "重要句型翻譯", "front": "厚労省は外出後の手洗いや咳エチケットなど、基本的な感染対策を呼びかけています。", "backMain": "厚勞省呼籲民眾落實外出後洗手與咳嗽禮節等基本防疫措施。", "backSub": "", "note": "關鍵詞：厚労省（こうろうしょう）／咳エチケット（咳嗽禮節）／呼びかける（呼籲）", "ttsText": "厚労省は外出後の手洗いや咳エチケットなど、基本的な感染対策を呼びかけています。", "sourceRef": {"lesson": "L10", "jp": "厚労省は外出後の手洗いや咳エチケットなど基本的な感染対策を呼びかけています。", "zh": "厚勞省呼籲民眾落實外出後洗手與咳嗽禮節等基本防疫措施。"}}, {"id": "E1013-47", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L11", "topic": "10～13課小考・句子翻譯 #2", "frontLabel": "日翻中・請翻譯成自然繁體中文", "target": "重要句型翻譯", "front": "その自覚を持って役割を果たしていきたい。", "backMain": "我將懷抱著這份自覺，好好履行我們的職責。", "backSub": "", "note": "※ 原卷作答「想抱著那份自覺完成自己的職責」亦獲滿分｜關鍵句型：〜を持って（懷抱著…）／役割を果たす（履行職責）", "ttsText": "その自覚を持って役割を果たしていきたい。", "sourceRef": {"lesson": "L11", "jp": "防災庁のDNAに大規模災害を刻み込むことにした。その自覚を持って役割を果たしていきたい。", "zh": "決定將大規模災害刻入防災廳DNA，懷抱這份自覺持續履行職責。"}}, {"id": "E1013-48", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・讀解簡答 #1", "frontLabel": "讀解簡答・請先展開上方短文再作答", "target": "閱讀理解", "front": "行動電源在什麼季節特別需要注意？為什麼？", "backMain": "夏季（氣溫升高的夏場）。因為鋰離子電池具有不耐熱的特性，起火事故多集中於夏季。", "backSub": "", "note": "", "redCorrection": false, "passageKey": "P_12_SHORT", "ttsText": "特に気温が高くなる夏場は注意が必要です。リチウムイオン電池は熱に弱い性質があり、事故が集中しています。", "sourceRef": {"lesson": "L12", "jp": "特に気温が高くなる夏場は注意が必要です。リチウムイオン電池は熱に弱い性質があり、事故が集中しています。", "zh": "特別是氣溫升高的夏季需要留意，因鋰離子電池不耐熱，事故集中發生。"}}, {"id": "E1013-49", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・讀解簡答 #2", "frontLabel": "讀解簡答・請先展開上方短文再作答", "target": "閱讀理解", "front": "文中列出哪三種應避免的行為？", "backMain": "① 不要在包包內等容易積聚熱氣的地方充電；② 不要放置在陽光直射處或車內；③ 不要讓它受到強烈撞擊。", "backSub": "", "note": "", "redCorrection": false, "passageKey": "P_12_SHORT", "ttsText": "かばんの中など熱のこもる場所で充電しないこと、直射日光が当たる場所や車内に放置しないこと、強い衝撃を与えないことに注意を呼びかけています。", "sourceRef": {"lesson": "L12", "jp": "かばんの中など熱のこもる場所で充電しないこと、直射日光が当たる場所や車内に放置しないこと、強い衝撃を与えないことに注意を呼びかけています。", "zh": "不要在悶熱處充電、不要放在直射陽光或車內、不要給予強烈撞擊。"}}, {"id": "E1013-50", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・讀解簡答 #3", "frontLabel": "讀解簡答・請先展開上方短文再作答", "target": "閱讀理解", "front": "「熱のこもる場所」是指什麼樣的地方？", "backMain": "熱氣難以散出、容易積聚熱氣（悶熱）的地方（例如包包內部）。", "backSub": "", "note": "", "redCorrection": false, "passageKey": "P_12_SHORT", "ttsText": "かばんの中など【熱のこもる場所】で充電しないこと", "sourceRef": {"lesson": "L12", "jp": "かばんの中など【熱のこもる場所】で充電しないこと", "zh": "不要在包包內等容易積聚熱氣的地方充電。"}}, {"id": "E1013-51", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・讀解簡答 #4", "frontLabel": "讀解簡答・請先展開上方短文再作答", "target": "閱讀理解", "front": "「いつも以上に」在本文中的意思是什麼？", "backMain": "比平時更加（比平常更……）", "backSub": "", "note": "✏️ 原卷寫錯紅筆訂正處（原卷紅筆訂正為「比平時更加留意」）", "redCorrection": true, "passageKey": "P_12_SHORT", "ttsText": "夏場は【いつも以上に】電池の減り具合にも気を付けましょう。", "sourceRef": {"lesson": "L12", "jp": "夏場は【いつも以上に】電池の減り具合にも気を付けましょう。", "zh": "夏季請比平時更加留意電池電量的消耗情況。"}}, {"id": "E1013-52", "type": "FLASHCARD", "sourceType": "original", "examGroup": "exam1013", "lesson": "L12", "topic": "10～13課小考・讀解簡答 #5", "frontLabel": "讀解簡答・請先展開上方短文再作答", "target": "閱讀理解", "front": "請用一句中文概述本文的主要提醒。", "backMain": "夏季氣溫高，行動電源（鋰離子電池）容易發生起火事故，使用時應避免高溫悶熱、陽光直射及強烈撞擊，並比平時更加留意電量消耗情況。", "backSub": "", "note": "", "redCorrection": false, "passageKey": "P_12_SHORT", "ttsText": "モバイルバッテリーの発火事故が相次いでいます。特に気温が高くなる夏場は注意が必要です。", "sourceRef": {"lesson": "L12", "jp": "モバイルバッテリーの発火事故が相次いでいます。特に気温が高くなる夏場は注意が必要です。", "zh": "行動電源起火事故接連發生，夏季特別需要多加留意安全使用。"}}, {"id": "N01", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・漢字讀音", "question": "室蘭市の<u>高台<\/u>にある神社で木々が紅葉している。", "options": ["たかだい", "こうだい", "たかば", "こうたい"], "answerIndex": 0, "explanation": "「高台」讀作「たかだい」，意為高地、高台。", "ttsText": "室蘭市の高台にある神社で木々が紅葉している。", "sourceRef": {"lesson": "L14", "jp": "室蘭市の【高台】にある神社でヤマモミジやドウダンツツジなどの木々が紅葉し…", "zh": "位於室蘭市高台上的神社裡，山楓和燈台杜鵑等樹木正值紅葉期。"}}, {"id": "N02", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・漢字讀音", "question": "ヤマモミジなどの木々が紅葉し、<u>見頃<\/u>を迎えています。", "options": ["みごろ", "みころ", "けんごろ", "みるごろ"], "answerIndex": 0, "explanation": "「見頃」讀作「みごろ」，意為（花、紅葉等的）最佳觀賞期。", "ttsText": "ヤマモミジなどの木々が紅葉し、見頃を迎えています。", "sourceRef": {"lesson": "L14", "jp": "木々が紅葉し、【見頃】を迎えています。", "zh": "樹木轉紅，迎來最佳觀賞期。"}}, {"id": "N03", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・漢字讀音", "question": "<u>境内<\/u>では、自生するヤマモミジが色づきます。", "options": ["けいだい", "きょうだい", "さかいだい", "けいない"], "answerIndex": 0, "explanation": "「境内」讀作「けいだい」，指神社或寺院的院內、境內。", "ttsText": "境内では、自生するヤマモミジが色づきます。", "sourceRef": {"lesson": "L14", "jp": "【境内】では、自生するヤマモミジや…ドウダンツツジが…色づきます。", "zh": "在神社境內，自然生長的山楓與燈台杜鵑逐漸轉色。"}}, {"id": "N04", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・漢字讀音", "question": "25年ほど前に<u>氏子<\/u>らによって植えられたドウダンツツジが色づく。", "options": ["うじこ", "しこ", "うじご", "みこ"], "answerIndex": 0, "explanation": "「氏子」讀作「うじこ」，指守護當地神社的信眾。", "ttsText": "25年ほど前に氏子らによって植えられたドウダンツツジが色づく。", "sourceRef": {"lesson": "L14", "jp": "25年ほど前に【氏子】らによって植えられたドウダンツツジが毎年…色づきます。", "zh": "約25年前由神社信眾種下的燈台杜鵑每年都會轉色。"}}, {"id": "N05", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・漢字讀音", "question": "<u>宮司<\/u>の中島英司さんは「ぜひ見に来てほしい」と話していた。", "options": ["ぐうじ", "きゅうし", "みやじ", "くうじ"], "answerIndex": 0, "explanation": "「宮司」讀作「ぐうじ」，指神社的主持神職人員。", "ttsText": "宮司の中島英司さんは「ぜひ見に来てほしい」と話していた。", "sourceRef": {"lesson": "L14", "jp": "【宮司】の中島英司さんは「今ちょうど…すばらしい時期なので見に来てほしいです」と話していました。", "zh": "宮司中島英司表示現在正好是最美時期，希望大家前來欣賞。"}}, {"id": "N06", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・文法選擇", "question": "本輪西八幡神社は、市内を（　　）高台にあり、室蘭港などを眺めることができます。", "options": ["見渡せる", "見落とせる", "見送れる", "見合わせられる"], "answerIndex": 0, "explanation": "「見渡す（眺望、俯瞰）」的可能形為「見渡せる（可以眺望）」。", "ttsText": "本輪西八幡神社は、市内を見渡せる高台にあり、室蘭港などを眺めることができます。", "sourceRef": {"lesson": "L14", "jp": "室蘭市の本輪西八幡神社は、市内を【見渡せる】高台にあり…", "zh": "本輪西八幡神社座落於可俯瞰市區的高台上。"}}, {"id": "N07", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・文法選擇", "question": "25年ほど前に氏子ら（　　）植えられたドウダンツツジが美しく紅葉している。", "options": ["によって", "について", "にかけて", "にとって"], "answerIndex": 0, "explanation": "「名詞＋によって」用於被動句標示動作的施行者（由……所種下）。", "ttsText": "25年ほど前に氏子らによって植えられたドウダンツツジが美しく紅葉している。", "sourceRef": {"lesson": "L14", "jp": "25年ほど前に氏子ら【によって】植えられたドウダンツツジが…色づきます。", "zh": "約25年前由神社信眾等人種下的燈台杜鵑逐漸轉色。"}}, {"id": "N08", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・文法選擇", "question": "境内の木々は、毎年10月下旬から11月中旬（　　）色づきます。", "options": ["にかけて", "につれて", "にわたって", "にもとづいて"], "answerIndex": 0, "explanation": "「～から～にかけて」表示「從……到……這段大致期間」。", "ttsText": "境内の木々は、毎年10月下旬から11月中旬にかけて色づきます。", "sourceRef": {"lesson": "L14", "jp": "毎年10月下旬から11月中旬【にかけて】色づきます。", "zh": "每年從10月下旬至11月中旬逐漸轉色。"}}, {"id": "N09", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・文法選擇", "question": "黄色やオレンジ色に色づいた葉が静かに風に揺れていて、深まりゆく秋を（　　）。", "options": ["感じさせます", "感じられます", "感じています", "感じたいです"], "answerIndex": 0, "explanation": "「感じさせる」為使役形，表示某景象「讓人感受到（秋意漸深）」。", "ttsText": "黄色やオレンジ色に色づいた葉が静かに風に揺れていて、深まりゆく秋を感じさせます。", "sourceRef": {"lesson": "L14", "jp": "ヤマモミジの葉が静かに風に揺れていて深まりゆく秋を【感じさせます】。", "zh": "山楓葉靜靜地隨風搖曳，讓人感受到秋意漸深。"}}, {"id": "N10", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・文法選擇", "question": "神社によりますと、ヤマモミジは今週（　　）くらいが見頃だということです。", "options": ["いっぱい", "だらけ", "ばかり", "きり"], "answerIndex": 0, "explanation": "「時間名詞＋いっぱい」表示「整個……期間／直到……為止」。「今週いっぱい」即「直到本週結束」。", "ttsText": "神社によりますと、ヤマモミジは今週いっぱいくらいが見頃だということです。", "sourceRef": {"lesson": "L14", "jp": "ヤマモミジは今週【いっぱい】くらいが見頃で、ドウダンツツジは来週末ごろまで楽しめる見通しだということです。", "zh": "山楓預計本週內仍是觀賞期，燈台杜鵑可賞至下週末左右。"}}, {"id": "N11", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・閱讀理解", "question": "室蘭市の本輪西八幡神社から眺めることができる景色として、記事に挙げられているものはどれですか。", "options": ["「鉄のまち室蘭」の工場群や室蘭港", "札幌市内の繁華街や雪まつり会場", "神社周辺の温泉街やスキー場", "歴史的な城郭や古い商店街"], "answerIndex": 0, "explanation": "文章第二句指出神社位於可眺望市區的高台，能欣賞「“鉄のまち室蘭”の工場群や室蘭港」。", "ttsText": "室蘭市の本輪西八幡神社から眺めることができる景色として、記事に挙げられているものはどれですか。", "sourceRef": {"lesson": "L14", "jp": "“鉄のまち室蘭”の工場群や室蘭港などを眺めることができます。", "zh": "可以欣賞「鐵之城室蘭」的工廠群及室蘭港等景色。"}, "passageKey": "P_L14"}, {"id": "N12", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L14", "topic": "第14課延伸・閱讀理解", "question": "記事の内容と合っているものはどれですか。", "options": ["ヤマモミジは今週いっぱい頃が見頃で、ドウダンツツジは来週末頃まで楽しめる見通しだ", "境内のヤマモミジは、25年ほど前に氏子らが植えたものである", "紅葉の時期は毎年12月上旬から下旬にかけてである", "今年の紅葉は赤色だけで、黄色やオレンジ色は見られない"], "answerIndex": 0, "explanation": "25年前由氏子種下的是「ドウダンツツジ」（山楓是自生）；紅葉期為10月下旬～11月中旬；顏色有黃、橘、紅漸層。故僅選項(A)正確。", "ttsText": "記事の内容と合っているものはどれですか。", "sourceRef": {"lesson": "L14", "jp": "ヤマモミジは今週いっぱいくらいが見頃で、ドウダンツツジは来週末ごろまで楽しめる見通しだということです。", "zh": "山楓預計本週左右仍是最佳觀賞期，燈台杜鵑則預計可欣賞到下週末左右。"}, "passageKey": "P_L14"}, {"id": "N13", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L10", "topic": "第10課延伸・漢字讀音", "question": "インフルエンザの感染者数は前週から<u>微増<\/u>した。", "options": ["びぞう", "みぞう", "びそう", "しょうぞう"], "answerIndex": 0, "explanation": "「微増」讀作「びぞう」，意為微幅增加（反義詞：微減 びげん）。", "ttsText": "インフルエンザの感染者数は前週から微増した。", "sourceRef": {"lesson": "L10", "jp": "1医療機関あたり9.49人で前週から【微増】 前年同時期の約1.5倍", "zh": "平均每間醫療機構9.49人，較前週微幅增加。"}}, {"id": "N14", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L10", "topic": "第10課延伸・文法選擇", "question": "全国の感染者数は、1医療機関（　　）9.49人となりました。", "options": ["あたり", "ながら", "ばかり", "とおり"], "answerIndex": 0, "explanation": "「數量/單位名詞＋あたり」表示「平均每……」。", "ttsText": "全国の感染者数は、1医療機関あたり9.49人となりました。", "sourceRef": {"lesson": "L10", "jp": "全国のインフルエンザの感染者数は前週に比べてわずかに増加し、1医療機関【あたり】9.49人となりました。", "zh": "全國流感感染人數較前週微增，平均每間醫療機構為9.49人。"}}, {"id": "N15", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L10", "topic": "第10課延伸・文法選擇", "question": "都道府県別では愛媛県が22.82人と最も多く、（　　）沖縄県で17.39人となっています。", "options": ["ついで", "ところで", "もっとも", "かえって"], "answerIndex": 0, "explanation": "「ついで（次いで）」意為「其次是……、緊接著是……」，常用於列舉統計排名。", "ttsText": "都道府県別では愛媛県が22.82人と最も多く、ついで沖縄県で17.39人となっています。", "sourceRef": {"lesson": "L10", "jp": "都道府県別では愛媛県が22.82人と最も多く、【ついで】沖縄県で17.39人、兵庫県で15.02人となっています。", "zh": "按都道府縣來看以愛媛縣最多，其次為沖繩縣、兵庫縣。"}}, {"id": "N16", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L10", "topic": "第10課延伸・文法選擇", "question": "厚労省は外出後の手洗いや咳エチケットなど基本的な感染対策を（　　）。", "options": ["呼びかけています", "問いかけています", "出かけています", "見かけています"], "answerIndex": 0, "explanation": "「呼びかける」意為「呼籲、倡導」，新聞中常用於官方提醒民眾注意安全或防疫。", "ttsText": "厚労省は外出後の手洗いや咳エチケットなど基本的な感染対策を呼びかけています。", "sourceRef": {"lesson": "L10", "jp": "厚労省は外出後の手洗いや咳エチケットなど基本的な感染対策を【呼びかけています】。", "zh": "厚勞省呼籲民眾落實外出後洗手與咳嗽禮節等基本防疫措施。"}}, {"id": "N17", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L10", "topic": "第10課延伸・閱讀理解", "question": "第10課のインフルエンザに関する記事の内容として正しいものはどれですか。", "options": ["前年同時期と比べると、感染者数はおよそ1.5倍になっている", "感染者数は前の週よりわずかに減少した", "都道府県別では兵庫県が最も多かった", "厚労省は外出そのものを禁止すると発表した"], "answerIndex": 0, "explanation": "文章指出感染人數較前一週（9.08人）微增至9.49人、為去年同期約1.5倍；最多為愛媛縣（22.82人）；厚勞省呼籲的是基本防疫對策。", "ttsText": "第10課のインフルエンザに関する記事の内容として正しいものはどれですか。", "sourceRef": {"lesson": "L10", "jp": "前の週の9.08人からわずかに増加し、前年同時期と比べるとおよそ1.5倍となっています。", "zh": "較前一週的9.08人微幅增加，與去年同期相比大約為1.5倍。"}, "passageKey": "P_L10"}, {"id": "N18", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L11", "topic": "第11課延伸・漢字讀音", "question": "災害対応を担う司令塔として「防災庁」が2日に<u>発足<\/u>しました。", "options": ["ほっそく", "はっそく", "はつそく", "ぼっそく"], "answerIndex": 0, "explanation": "「発足」在新聞標準讀音為「ほっそく」（意為組織成立、啟動）。", "ttsText": "災害対応を担う司令塔として「防災庁」が2日に発足しました。", "sourceRef": {"lesson": "L11", "jp": "災害対応を担う司令塔として「防災庁」が2日に【発足】しました。", "zh": "作為災害應對總指揮中心的「防災廳」於2日正式成立。"}}, {"id": "N19", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L11", "topic": "第11課延伸・漢字讀音", "question": "防災庁のDNAに大規模災害を<u>刻み込む<\/u>ことにした。", "options": ["きざみこむ", "こくみこむ", "けずりこむ", "しるしこむ"], "answerIndex": 0, "explanation": "「刻み込む」讀作「きざみこむ」，意為深深刻入、銘記於心。", "ttsText": "防災庁のDNAに大規模災害を刻み込むことにした。", "sourceRef": {"lesson": "L11", "jp": "防災庁のDNAに（国難級の）大規模災害を【刻み込む】ことにした。", "zh": "我決定將國難級的大規模災害深深刻入防災廳的DNA中。"}}, {"id": "N20", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L11", "topic": "第11課延伸・文法選擇", "question": "細野大臣は「その自覚を持って役割を（　　）いきたい」と述べた。", "options": ["果たして", "逃して", "落として", "明かして"], "answerIndex": 0, "explanation": "固定搭配「役割を果たす（はたす）」意為「履行職責、發揮作用」。", "ttsText": "細野大臣は「その自覚を持って役割を果たしていきたい」と述べた。", "sourceRef": {"lesson": "L11", "jp": "その自覚を持って役割を【果たして】いきたい。", "zh": "我將懷抱著這份自覺，持續履行我們的職責。"}}, {"id": "N21", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L11", "topic": "第11課延伸・閱讀理解", "question": "「防災庁」発足にあたり、全国民に対して出された「緊急要請」の内容として記事に挙げられているものはどれですか。", "options": ["1週間分の水・食料・携帯用トイレなどの備蓄", "自宅の耐震改修工事を1か月以内に完了すること", "全員が地域の消防団へ強制的に加入すること", "災害発生後すぐに自家用車で避難すること"], "answerIndex": 0, "explanation": "文章最後一段明確指出緊急要請要求全國國民儲備「1週間分の水・食料・携帯用トイレなどの備蓄」。", "ttsText": "「防災庁」発足にあたり、全国民に対して出された「緊急要請」の内容として記事に挙げられているものはどれですか。", "sourceRef": {"lesson": "L11", "jp": "全国民に対し「1週間分の水・食料・携帯用トイレなどの備蓄」などを求める「緊急要請」を出しました。", "zh": "向全體國民發出要求儲備1週份的水、食料與攜帶式馬桶等物資的緊急要請。"}, "passageKey": "P_L11"}, {"id": "N22", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L12", "topic": "第12課延伸・漢字讀音", "question": "夏場はいつも以上に、電池の<u>減り具合<\/u>に気を付けましょう。", "options": ["へりぐあい", "げんりぐあい", "へりくあい", "へりごあい"], "answerIndex": 0, "explanation": "「減り具合」讀作「へりぐあい」，意為減少的程度、電量消耗狀況。", "ttsText": "夏場はいつも以上に、電池の減り具合に気を付けましょう。", "sourceRef": {"lesson": "L12", "jp": "夏場はいつも以上に、電池の【減り具合】に気を付けましょう。", "zh": "夏季請比平時更加留意電池電量的消耗情況。"}}, {"id": "N23", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L12", "topic": "第12課延伸・文法選擇", "question": "リチウムイオン電池は、熱（　　）性質があり、夏場に事故が集中しています。", "options": ["に弱い", "が強い", "に強い", "を弱い"], "answerIndex": 0, "explanation": "「名詞＋に弱い」表示「不耐……、容易受……影響」。", "ttsText": "リチウムイオン電池は、熱に弱い性質があり、夏場に事故が集中しています。", "sourceRef": {"lesson": "L12", "jp": "実は、リチウムイオン電池は、熱【に弱い】性質があり、事故が集中しています。", "zh": "其實鋰離子電池有不耐熱的特性，因此事故集中發生。"}}, {"id": "N24", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L12", "topic": "第12課延伸・文法選擇", "question": "航空機でも、モバイルバッテリーの持ち込みを1人2個（　　）制限している。", "options": ["までに", "ごとに", "おきに", "だけに"], "answerIndex": 0, "explanation": "「數量＋までに制限する」表示將上限限制在該數量以內。", "ttsText": "航空機でも、モバイルバッテリーの持ち込みを1人2個までに制限している。", "sourceRef": {"lesson": "L12", "jp": "航空機でも、今年4月から、モバイルバッテリーの持ち込みを1人2個【までに】制限。", "zh": "搭飛機自今年4月起限制每人最多只能攜帶2個行動電源。"}}, {"id": "N25", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L12", "topic": "第12課延伸・文法選擇", "question": "車内では、モバイルバッテリーで充電し（　　）呼びかける事態になっています。", "options": ["ないように", "ないほど", "ないのに", "ないまま"], "answerIndex": 0, "explanation": "「動詞ない形＋ように呼びかける」表示「呼籲不要……」。", "ttsText": "車内では、モバイルバッテリーで充電しないように呼びかける事態になっています。", "sourceRef": {"lesson": "L12", "jp": "車内では、モバイルバッテリーで充電し【ないように】呼びかける事態になっています。", "zh": "列車上甚至因此呼籲乘客不要使用行動電源充電。"}}, {"id": "N26", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L13", "topic": "第13課延伸・漢字讀音", "question": "メール配信サービスを<u>手掛ける<\/u>「アララ」でも情報流出が起きた。", "options": ["てがける", "しゅかける", "てかける", "たがける"], "answerIndex": 0, "explanation": "「手掛ける」讀作「てがける」，意為從事、經營、負責（業務或服務）。", "ttsText": "メール配信サービスを手掛ける「アララ」でも情報流出が起きた。", "sourceRef": {"lesson": "L13", "jp": "また、メール配信サービスを【手掛ける】「アララ」によりますと…", "zh": "此外，據經營電子郵件發送服務的「Arara」表示……"}}, {"id": "N27", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L13", "topic": "第13課延伸・文法選擇", "question": "漏えいが確認されたのは、氏名やメールアドレス、電話番号（　　）個人情報です。", "options": ["といった", "にとって", "について", "にかけて"], "answerIndex": 0, "explanation": "「～といった＋名詞」用於列舉代表性項目後，概括同類事物（像……這類的……）。", "ttsText": "漏えいが確認されたのは、氏名やメールアドレス、電話番号といった個人情報です。", "sourceRef": {"lesson": "L13", "jp": "従業員などの氏名やメールアドレス、電話番号【といった】個人情報で…", "zh": "包括員工等人的姓名、電子郵件地址、電話號碼等個人資料。"}}, {"id": "N28", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L13", "topic": "第13課延伸・文法選擇", "question": "クレジットカード会社に（　　）詐欺メールが最大713万通送信されていた。", "options": ["なりすました", "立ち会った", "こだわった", "寄り添った"], "answerIndex": 0, "explanation": "「名詞＋になりすます」意為「冒充、假扮成某人或某機構」。", "ttsText": "クレジットカード会社になりすました詐欺メールが最大713万通送信されていた。", "sourceRef": {"lesson": "L13", "jp": "クレジットカード会社に【なりすました】詐欺メールがアララのサーバーを利用して最大713万通送信されていた", "zh": "有人利用Arara伺服器冒充信用卡公司寄出最多713萬封詐騙郵件。"}}, {"id": "N29", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L13", "topic": "第13課延伸・文法選擇", "question": "詐欺メールがアララのサーバーを利用して最大713万通（　　）ことを明らかにした。", "options": ["送信されていた", "送信させていた", "送信していた", "送信しそうだった"], "answerIndex": 0, "explanation": "主詞是「詐欺メール（詐騙郵件）」，因此用被動進行狀態「送信されていた（當時曾被持續寄出）」。", "ttsText": "詐欺メールがアララのサーバーを利用して最大713万通送信されていたことを明らかにした。", "sourceRef": {"lesson": "L13", "jp": "詐欺メールがアララのサーバーを利用して最大713万通【送信されていた】ことを明らかにし、現在サービスを停止しています。", "zh": "揭露當時曾寄出最多713萬封詐騙郵件，目前已暫停服務。"}}, {"id": "N30", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L13", "topic": "第13課延伸・閱讀理解", "question": "第13課の不正アクセス被害に関する記事の内容として正しいものはどれですか。", "options": ["サントリーHDとノジマの流出情報には、いずれもクレジットカード情報は含まれていないとしている", "サントリーHDから流出した個人情報は約700万件にのぼる", "アララは詐欺メールの送信が確認されたあとも、現在サービスを継続している", "ノジマから流出したのは取引先企業の電話番号のみである"], "answerIndex": 0, "explanation": "三得利HD外洩為10萬人以上、Nojima約700萬筆會員資料（皆不含信用卡資訊）；Arara則目前已停止服務（サービスを停止しています）。", "ttsText": "第13課の不正アクセス被害に関する記事の内容として正しいものはどれですか。", "sourceRef": {"lesson": "L13", "jp": "クレジットカードなどの情報は含まれていないとしています。…こちらもクレジットカードなどの情報は含まれていないということです。", "zh": "兩家公司皆表示外洩資料不包含信用卡等資訊。"}, "passageKey": "P_L13"}, {"id": "N31", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L7", "topic": "第7課延伸・漢字讀音", "question": "被害児童側は、互いの保護者が<u>立ち会う<\/u>中での謝罪を望んでいた。", "options": ["たちあう", "たてあう", "りっかい", "だちあう"], "answerIndex": 0, "explanation": "「立ち会う」讀作「たちあう」，意為在場、列席、陪同。", "ttsText": "被害児童側は、互いの保護者が立ち会う中での謝罪を望んでいた。", "sourceRef": {"lesson": "L7", "jp": "被害児童側は、互いの保護者が【立ち会う】中での謝罪を望んでいました。", "zh": "受害學童方原本希望在雙方家長陪同下進行道歉。"}}, {"id": "N32", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L7", "topic": "第7課延伸・漢字讀音", "question": "手紙を<u>不審<\/u>に思った母親が、女子児童の家に問い合わせた。", "options": ["ふしん", "ふばん", "ぶしん", "ふじん"], "answerIndex": 0, "explanation": "「不審」讀作「ふしん」，意為可疑、起疑。", "ttsText": "手紙を不審に思った母親が、女子児童の家に問い合わせた。", "sourceRef": {"lesson": "L7", "jp": "手紙を【不審】に思った母親が、女子児童の家に問い合わせたところ、偽物とわかり…", "zh": "察覺信件有異的母親向女童家詢問後，證實是假信。"}}, {"id": "N33", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L7", "topic": "第7課延伸・文法選擇", "question": "手紙を不審に思った母親が女子児童の家に問い合わせた（　　）、偽物とわかった。", "options": ["ところ", "ところで", "ものの", "うえで"], "answerIndex": 0, "explanation": "「動詞た形＋ところ」表示「做了某事之後，發現了某結果」。", "ttsText": "手紙を不審に思った母親が女子児童の家に問い合わせたところ、偽物とわかった。", "sourceRef": {"lesson": "L7", "jp": "手紙を不審に思った母親が、女子児童の家に問い合わせた【ところ】、偽物とわかり…", "zh": "母親向女童家中詢問後，發現信件是偽造的。"}}, {"id": "N34", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L9", "topic": "第9課延伸・閱讀理解", "question": "第9課のデモに関する記事で、政府がおよそ7万人の警察官を動員し警戒を強化した理由は何ですか。", "options": ["先週、略奪や破壊行為が相次いだため", "パリでのデモ参加者が1000万人を超えたため", "イタリアとアルバニアからデモ隊が国境を越えてきたため", "警察官の労働環境改善を求めるストライキが起きたため"], "answerIndex": 0, "explanation": "原文明確指出「先週は略奪や破壊行為が相次いだことから、政府はおよそ7万人の警察官を動員」。", "ttsText": "第9課のデモに関する記事で、政府がおよそ7万人の警察官を動員し警戒を強化した理由は何ですか。", "sourceRef": {"lesson": "L9", "jp": "先週は略奪や破壊行為が相次いだことから、政府はおよそ7万人の警察官を動員。一部地域でデモを禁止するなど、警戒を強化しました。", "zh": "因上週接連發生掠奪與破壞行為，政府動員約7萬名警力並加強警戒。"}, "passageKey": "P_L9"}, {"id": "N35", "type": "QUIZ", "sourceType": "new", "examGroup": "ext", "lesson": "L9", "topic": "第9課延伸・閱讀理解", "question": "第9課の記事で述べられているパリおよび他国の状況について、正しいものはどれですか。", "options": ["パリでは概ね平和的だったが終盤におよそ500人が暴徒化し、イタリアやアルバニアでもデモが起きている", "パリでは最初から最後まで衝突は一切起きず、拘束者はゼロだった", "24日のデモの主な要求はハロウィンイベントの中止だった", "アルバニアでは物価高よりも交通機関の運休に対するデモが中心だった"], "answerIndex": 0, "explanation": "巴黎大致和平但尾聲約500人暴徒化，全國拘留約1000人；義大利抗議物價高漲、阿爾巴尼亞批判教育制度不足。", "ttsText": "第9課の記事で述べられているパリおよび他国の状況について、正しいものはどれですか。", "sourceRef": {"lesson": "L9", "jp": "パリでは先週と比べれば概ね平和的なデモが行われていましたが、終盤におよそ500人が暴徒化し、警察と衝突しました。一方、イタリアでも…アルバニアでも…", "zh": "巴黎大致和平但尾聲約500人演變成暴徒與警方衝突，義大利與阿爾巴尼亞亦發生抗議示威。"}, "passageKey": "P_L9"}];
+    const HANDOUT_TABS = [{"key": "tabL7", "label": "第7課：松山霸凌"}, {"key": "tabTosuru", "label": "必考：〜とする"}, {"key": "tabL8", "label": "第8課：企鵝散步"}, {"key": "tabL9", "label": "第9課：示威遊行"}, {"key": "tabL10", "label": "第10課：流感防疫"}, {"key": "tabL11", "label": "第11課：防災廳"}, {"key": "tabL12", "label": "第12課：行動電源"}, {"key": "tabL13", "label": "第13課：企業資安"}, {"key": "tabL14", "label": "第14課：室蘭紅葉"}];
+    const HANDOUT_DATA = {"tabL7": {"title": "第 7 課：「好きな人探る」女子児童装い偽手紙…児童が不登校・転校 松山市教委がいじめ「重大事態」報告書公表", "jp": "愛媛県松山市の教育委員会は30日までに、市立小学校でいじめ防止対策推進法に基づく「重大事態」があったとして、調査報告書の概要を発表しました。報告書などによりますと、去年10月21日、同級生3人が、被害児童の好きな人を探り出そうと、クラスの女子児童を装って、放課後に呼び出す手紙を渡したということです。手紙を不審に思った母親が、女子児童の家に問い合わせたところ、偽物とわかり、被害児童は翌日から学校に通えなくなりました。松山市教育委員会では去年12月、被害児童の保護者から「状況が改善しない」と連絡を受け「いじめ重大事態」として認定しました。被害児童は既に転校、現在は落ち着いた生活を送っているということです。報告書では学校側の不適切な対応も指摘しています。被害児童側は、互いの保護者が立ち会う中での謝罪を望んでいました。しかし、子ども同士の謝罪にこだわった学校側が「教育委員会も同意している」と嘘の説明をしたことなどで、保護者が精神的苦痛を受けたとして「被害児童や保護者に、より丁寧に寄り添う必要があった」としています。再発防止に向けて松山市教育委員会は、生徒指導主事や校長の研修会で、いじめへの対応について指導を行ったということです。", "zh": "日本愛媛縣松山市教育委員會於30日前公佈了一份調查報告摘要，認定該市一所市立小學發生了基於《校園霸凌防止對策推進法》規定的「重大事態」。\n根據報告等內容指出，去年10月21日，有3名同班同學為了探聽受害學童喜歡的對象，冒充班上一名女同學的名義，遞交了一封將其約在放學後見面的信件。受害學童的母親察覺信件有異，向該名女童家中詢問後，證實信件為偽造。受害學童自翌日起便無法到校上課。\n松山市教育委員會於去年12月接獲受害學童家長「情況未見改善」的通報後，正式將此案認定為「霸凌重大事態」。受害學童目前已經轉學，生活恢復平靜。\n報告中亦指出了校方應對上的不當之處。受害學童方原本希望在雙方家長陪同下進行道歉；然而校方卻堅持僅讓學童之間相互道歉，甚至謊稱「教育委員會也同意此做法」，導致家長承受精神痛苦。報告因此指出「校方本應更細心體貼地陪伴與關懷受害學童及家長」。為防止類似事件再次發生，松山市教育委員會已在針對學務輔導主任及校長舉辦的研習會中，加強霸凌應對指導。", "extraHtml": "\n        <div class=\"handout-section\">\n          <h4>核心單字表（20個必考詞彙）<\/h4>\n          <table class=\"handout-table\">\n            <thead><tr><th>単語<\/th><th>読み方<\/th><th>意味のヒント<\/th><\/tr><\/thead>\n            <tbody>\n              <tr><td>対策<\/td><td>たいさく<\/td><td>対処法・手立て（對策）<\/td><\/tr>\n              <tr><td>推進<\/td><td>すいしん<\/td><td>前に進めること（推進）<\/td><\/tr>\n              <tr><td>概要<\/td><td>がいよう<\/td><td>大体の内容・あらまし（概要）<\/td><\/tr>\n              <tr><td>同級生<\/td><td>どうきゅうせい<\/td><td>同じ学年・学級の人（同班同學）<\/td><\/tr>\n              <tr><td>探り出す<\/td><td>さぐりだす<\/td><td>探して見つけ出す（探聽出）<\/td><\/tr>\n              <tr><td>装う<\/td><td>よそおう<\/td><td>見せかける（假裝、冒充）<\/td><\/tr>\n              <tr><td>放課後<\/td><td>ほうかご<\/td><td>授業が終わったあと（放學後）<\/td><\/tr>\n              <tr><td>不審<\/td><td>ふしん<\/td><td>疑わしいこと（可疑）<\/td><\/tr>\n              <tr><td>偽物<\/td><td>にせもの<\/td><td>本物ではないもの（偽造物）<\/td><\/tr>\n              <tr><td>改善<\/td><td>かいぜん<\/td><td>悪・不便な点を直す（改善）<\/td><\/tr>\n              <tr><td>認定<\/td><td>にんてい<\/td><td>事実・資格を認める（認定）<\/td><\/tr>\n              <tr><td>指摘<\/td><td>してき<\/td><td>問題点を指し示す（指出）<\/td><\/tr>\n              <tr><td>適切 / 不適切<\/td><td>てきせつ / ふてきせつ<\/td><td>妥當 / 不妥當<\/td><\/tr>\n              <tr><td>立ち会う<\/td><td>たちあう<\/td><td>その場に居合わせる（在場、陪同）<\/td><\/tr>\n              <tr><td>こだわる<\/td><td>こだわる<\/td><td>気にして執着する（拘泥、執著）<\/td><\/tr>\n              <tr><td>精神的<\/td><td>せいしんてき<\/td><td>心の・メンタルに関する（精神上的）<\/td><\/tr>\n              <tr><td>苦痛<\/td><td>くつう<\/td><td>苦しみ・つらさ（痛苦）<\/td><\/tr>\n              <tr><td>寄り添う<\/td><td>よりそう<\/td><td>心を通わせる（貼近、關懷陪伴）<\/td><\/tr>\n              <tr><td>再発<\/td><td>さいはつ<\/td><td>再び起こること（再次發生）<\/td><\/tr>\n              <tr><td>研修<\/td><td>けんしゅう<\/td><td>職務上の訓練・勉強（研習）<\/td><\/tr>\n            <\/tbody>\n          <\/table>\n        <\/div>\n        "}, "tabTosuru": {"title": "必考文法：「〜とする」四大重要用法整理", "jp": "", "zh": "", "extraHtml": "\n        <div class=\"handout-section\">\n          <h4>「〜とする」四大核心用法（郭碧蘭老師講義重點）<\/h4>\n          <p style=\"margin-bottom:10px;\"><strong>1. 決定・見なし・位置づけ（認定・設定）<\/strong><br>\n          ・接続：名詞 ＋ とする<br>\n          ・意味：〜と決める、〜とみなす、〜と位置づける（視為、定為、列為）<br>\n          ・新聞例句：「重大事態があった<strong>として<\/strong>、調査報告書の概要を発表しました」「いじめ重大事態<strong>として<\/strong>認定しました」<br>\n          ・其他例句：「今回のミスは不問に付すこと<strong>とします<\/strong>。」<\/p>\n          <p style=\"margin-bottom:10px;\"><strong>2. 見解・主張・発表の引用（〜と述べる）<\/strong><br>\n          ・接続：普通形（文） ＋ とする<br>\n          ・意味：〜と述べる、〜という見解を示す（認為、表示、指出）<br>\n          ・新聞例句：「被害児童や保護者に、より丁寧に寄り添う必要があった<strong>としています<\/strong>」「全国でおよそ1000人を拘束した<strong>としています<\/strong>」<\/p>\n          <p style=\"margin-bottom:10px;\"><strong>3. 仮定・条件（〜と仮定する）<\/strong><br>\n          ・接続：名詞 / 動詞・形容詞の普通形 ＋ とする（〜とすると / 〜としたら / 〜とすれば）<br>\n          ・意味：〜と仮定する、〜と設定する（假設、假定）<br>\n          ・例句：「この計画を実行に移す<strong>としたら<\/strong>、多額の予算が必要になる。」<\/p>\n          <p><strong>4. 直前の動作（まさに〜しようとする）<\/strong><br>\n          ・接続：動詞の意向形（〜う／〜よう） ＋ とする<br>\n          ・意味：まさに〜しようとする、〜しかける（正打算、正要）<br>\n          ・例句：「電車に乗<strong>ろうとした<\/strong>とき、ドアが閉まった。」<\/p>\n        <\/div>\n        <div class=\"handout-section\">\n          <h4>辨析速查表<\/h4>\n          <table class=\"handout-table\">\n            <thead><tr><th>形式<\/th><th>主要語氣<\/th><th>新聞文中的角色<\/th><\/tr><\/thead>\n            <tbody>\n              <tr><td>名詞＋として<\/td><td>資格・立場・名目<\/td><td>「作為……／以……基準」<\/td><\/tr>\n              <tr><td>文＋として（報告・発表）<\/td><td>理由・見解提示<\/td><td>「以……為由／判斷為……」<\/td><\/tr>\n              <tr><td>〜としている<\/td><td>官方・報告結論主張<\/td><td>「官方正式表示……」<\/td><\/tr>\n              <tr><td>〜ようとする<\/td><td>意志・直前動作<\/td><td>「正打算／正試圖……」<\/td><\/tr>\n            <\/tbody>\n          <\/table>\n        <\/div>\n        "}, "tabL8": {"title": "第 8 課：【ハロウィーン】衣装でペンギンのお散歩　島根県松江市", "jp": "かぼちゃのチョウにかぼちゃのアーチ。松江市にある松江フォーゲルパークでは、毎年10月、ハロウィンの飾り付けが園内を彩ります。中でも観光客の目を引くのは、ハロウィン仕様の服を着て歩いていく……はい、この、毎日2回行われるペンギンの散歩。今月はハロウィンの衣装を着て登場です。ペンギンたちもハロウィーンの衣装に少し興奮する様子も。（飼育員）「はい、これがですね、あの、私が1羽を構うとですね、他の子も『構ってくれ』っていう図なんです。嫉妬なんです。」なんとも愛らしいペンギンの散歩。訪れていた小学生からも笑みがこぼれます。（小学生）「可愛いと思います。歩いてるのがすごいと思います。」「ペンギン可愛い。」ハロウィーンの衣装を着たペンギンの散歩は、今月いっぱい行われます。", "zh": "南瓜蝴蝶與南瓜拱門。位於島根縣松江市的松江花鳥園（松江フォーゲルパーク），每年10月都會以萬聖節裝飾點綴園區。\n其中最吸引觀光客目光的，就是穿著萬聖節款式服裝散步、每天舉辦兩次的企鵝散步活動。這個月企鵝們換上萬聖節裝扮登場，似乎也對新衣服顯得有些興奮。\n（飼育員）「您看，只要我照顧其中一隻，其他企鵝就會露出『也理理我啦』的模樣，其實是在吃醋呢。」\n模樣惹人憐愛的企鵝散步，讓前來參觀的小學生也不禁展露笑容。\n（小學生）「我覺得好可愛，會這樣走路好厲害。」「企鵝好可愛。」\n穿著萬聖節服裝的企鵝散步活動，將一直舉行到這個月月底為止。", "extraHtml": "\n        <div class=\"handout-section\">\n          <h4>N2 / N1 重點表現解析<\/h4>\n          <p>1. <strong>〜を彩る（いろどる）<\/strong>：他動詞，點綴、為……增添色彩。<br>\n          2. <strong>目を引く（めをひく）<\/strong>：引人注目、吸睛。<br>\n          3. <strong>〜仕様（しよう）<\/strong>：接尾辭，表示「……規格／款式／特別設計」。<br>\n          4. <strong>構う（かまう） / 構ってくれ<\/strong>：關心、理睬；口語祈使形「也理理我啦」。<br>\n          5. <strong>笑みがこぼれる（えみがこぼれる）<\/strong>：自然流露出笑容、不禁莞爾。<br>\n          6. <strong>〜今月いっぱい<\/strong>：時間名詞＋いっぱい，表示「直到該時間結束為止／整整這個月」。<\/p>\n        <\/div>\n        "}, "tabL9": {"title": "第 9 課：各國示威遊行（デモの行進）", "jp": "デモの行進が始まりました。デモ隊の先頭にはですね、たくさんの警察官が配備されていて、厳重な態勢が敷かれています。24日のデモにはおよそ41万人が参加し、教育環境の改善や物価高対策などを求めました。先週は略奪や破壊行為が相次いだことから、政府はおよそ7万人の警察官を動員。一部地域でデモを禁止するなど、警戒を強化しました。パリでは先週と比べれば概ね平和的なデモが行われていましたが、終盤におよそ500人が暴徒化し、警察と衝突しました。政府はこれまでに全国でおよそ1000人を拘束したとしています。一方、イタリアでも各地で物価高などへの抗議デモが行われ、一部が警察と衝突。アルバニアでも不十分な教育制度などを批判するデモが続くなどしています。", "zh": "示威遊行隊伍開始前進了。在遊行隊伍最前方部署了大批警察，佈下嚴密的戒備態勢。\n24日的遊行約有41萬人參與，訴求改善教育環境及應對高物價等對策。由於上週接連發生掠奪與破壞行為，政府動員了約7萬名警力，並透過在部分地區禁止遊行等方式加強警戒。\n巴黎的遊行與上週相比大致上和平進行，但在尾聲時有約500人演變為暴徒，與警方發生衝突。政府表示，迄今已在全國拘留約1000人。\n另一方面，義大利各地也爆發抗議物價高漲的示威，部分群眾與警方衝突；阿爾巴尼亞則持續出現批判教育制度不足的示威遊行。", "extraHtml": "\n        <div class=\"handout-section\">\n          <h4>N2 / N1 重點表現解析<\/h4>\n          <p>1. <strong>態勢が敷かれる（たいせいがしかれる）<\/strong>：「敷く」被動形，部署嚴密戒備體系。<br>\n          2. <strong>〜が相次ぐ（あいつぐ）<\/strong>：自動詞，接連發生、相繼出現。<br>\n          3. <strong>〜ことから<\/strong>：從……事實來看／因為……緣故（客觀理由）。<br>\n          4. <strong>概ね（おおむね）<\/strong>：N1副詞，大致上、大體上（＝ほぼ、大体）。<br>\n          5. <strong>暴徒化する（ぼうとかする）<\/strong>：演變成暴徒。<br>\n          6. <strong>〜としています<\/strong>：官方聲稱、公布認定數據之新聞句型。<\/p>\n        <\/div>\n        "}, "tabL10": {"title": "第 10 課：【インフルエンザ感染者数】1医療機関あたり9.49人で前週から微増 前年同時期の約1.5倍", "jp": "全国のインフルエンザの感染者数は前週に比べてわずかに増加し、1医療機関あたり9.49人となりました。厚生労働省によりますと、今月19日から25日までの1週間に全国の定点医療機関から報告されたインフルエンザの感染者数は、1医療機関あたり9.49人でした。前の週の9.08人からわずかに増加し、前年同時期と比べるとおよそ1.5倍となっています。都道府県別では愛媛県が22.82人と最も多く、ついで沖縄県で17.39人、兵庫県で15.02人となっています。厚労省は外出後の手洗いや咳エチケットなど基本的な感染対策を呼びかけています。", "zh": "全日本流感感染人數較前一週微幅增加，平均每個醫療機構為 9.49 人。根據厚生勞動省表示，本月 19 日至 25 日的一週內，全日本指定醫療機構所通報的流感感染人數，平均每個醫療機構為 9.49 人。\n較前一週的 9.08 人微幅增加，與去年同期相比大約為 1.5 倍。若按都道府縣來看，愛媛縣以 22.82 人為最多，其次為沖繩縣的 17.39 人，以及兵庫縣的 15.02 人。厚勞省呼籲民眾落實外出後洗手與咳嗽禮節等基本防疫措施。", "extraHtml": "\n        <div class=\"handout-section\">\n          <h4>N3～N1 重點語彙與文法整理<\/h4>\n          <table class=\"handout-table\">\n            <thead><tr><th>表現・語彙<\/th><th>級別<\/th><th>重點解析<\/th><\/tr><\/thead>\n            <tbody>\n              <tr><td>～に比べて<\/td><td>N3<\/td><td>與……相比<\/td><\/tr>\n              <tr><td>わずかに<\/td><td>N3<\/td><td>稍微、微幅地<\/td><\/tr>\n              <tr><td>～によりますと<\/td><td>N3<\/td><td>根據……表示（消息來源）<\/td><\/tr>\n              <tr><td>～あたり<\/td><td>N2<\/td><td>平均每……（1医療機関あたり）<\/td><\/tr>\n              <tr><td>およそ<\/td><td>N2<\/td><td>大約、大概（＝約）<\/td><\/tr>\n              <tr><td>ついで（次いで）<\/td><td>N2<\/td><td>其次是、緊接著是（數據排名）<\/td><\/tr>\n              <tr><td>呼びかける<\/td><td>N2<\/td><td>呼籲、倡導<\/td><\/tr>\n              <tr><td>微増（びぞう）<\/td><td>N1/N2<\/td><td>微幅增加（反義：微減 びげん）<\/td><\/tr>\n              <tr><td>～となっています<\/td><td>N1/N2<\/td><td>新聞客觀呈現數據結果與現狀<\/td><\/tr>\n              <tr><td>厚労省 / 咳エチケット<\/td><td>新聞常識<\/td><td>厚生勞動省簡稱 / 咳嗽禮節<\/td><\/tr>\n            <\/tbody>\n          <\/table>\n        <\/div>\n        "}, "tabL11": {"title": "第 11 課：「防災庁」発足、全国民に「緊急要請」 細野大臣「DNAに大規模災害を刻み込む」", "jp": "災害対応を担う司令塔として「防災庁」が2日に発足しました。初代防災大臣に就任した細野豪志大臣は、会見で「国難級の災害が最大のミッション」と述べました。細野豪志防災大臣：防災庁のDNAに（国難級の）大規模災害を刻み込むことにした。その自覚を持って役割を果たしていきたい。「防災庁」は事前防災から復旧・復興までの一連の災害対応を担う司令塔として、発足しました。初代防災大臣に就任した細野大臣は、会見で「国難級の災害を自分事と捉えて備えていただきたい」と話しました。そのうえで「事前防災」の徹底のため、中央省庁と都道府県に加え、全国民に対し「1週間分の水・食料・携帯用トイレなどの備蓄」などを求める「緊急要請」を出しました。", "zh": "作為承擔災害應對總指揮中心（司令塔）功能的「防災廳」，於2日正式成立。就任首任防災大臣的細野豪志大臣在記者會上表示：「應對國難等級的災害是我們最大的使命。」\n細野豪志防災大臣：「我決定將（國難等級的）大規模災害深深刻入防災廳的DNA中。我將懷抱著這份自覺，好好履行我們的職責。」\n「防災廳」作為承擔從事前防災到復原、重建等一連串災害應對總指揮中心正式成立。細野大臣呼籲：「希望大家能將國難等級的災害視為與自己切身相關的事，並做好相應準備。」\n在此基礎之上，為了徹底落實「事前防災」，除了中央各部會與都道府縣之外，也向全體國民發布了要求「儲備1週份的水、食物及攜帶式馬桶等物資」的「緊急要請」。", "extraHtml": "\n        <div class=\"handout-section\">\n          <h4>重點單字與 N2/N1 文法<\/h4>\n          <table class=\"handout-table\">\n            <thead><tr><th>語彙・句型<\/th><th>讀音<\/th><th>中文意思與用法<\/th><\/tr><\/thead>\n            <tbody>\n              <tr><td>発足<\/td><td>ほっそく<\/td><td>（組織、機構）成立、啟動<\/td><\/tr>\n              <tr><td>担う<\/td><td>になう<\/td><td>承擔、肩負（責任、角色）<\/td><\/tr>\n              <tr><td>司令塔<\/td><td>しれいとう<\/td><td>總指揮中心<\/td><\/tr>\n              <tr><td>就任<\/td><td>しゅうにん<\/td><td>就任、上任（〜に就任する）<\/td><\/tr>\n              <tr><td>刻み込む<\/td><td>きざみこむ<\/td><td>深深刻入、銘記於心<\/td><\/tr>\n              <tr><td>復旧・復興<\/td><td>ふっきゅう・ふっこう<\/td><td>設施修復・災後重建<\/td><\/tr>\n              <tr><td>自分事と捉える<\/td><td>じぶんごとととらえる<\/td><td>視為切身相關之事（反義：他人事 ひとごと）<\/td><\/tr>\n              <tr><td>備蓄<\/td><td>びちく<\/td><td>儲備、備蓄<\/td><\/tr>\n              <tr><td>そのうえで<\/td><td>—<\/td><td>在此基礎之上、進而<\/td><\/tr>\n              <tr><td>～に対し / ～ていただきたい<\/td><td>—<\/td><td>針對、向…… / 客氣希望對方……<\/td><\/tr>\n            <\/tbody>\n          <\/table>\n        <\/div>\n        "}, "tabL12": {"title": "第 12 課：【1分解説】モバイルバッテリー 移動中の充電 どうすれば？", "jp": "1分でニュースをわかりやすく解説します。今回のテーマは「モバイルバッテリー、移動中の充電どうすればよい？」（消費者庁担当・佐々木萌記者）\nモバイルバッテリーの発火事故が相次いでいます。特に注意が必要なのが、気温が高くなる夏場。実は、リチウムイオン電池は、熱に弱い性質があり、事故が集中しています。\n6月には、東急東横線でも、モバイルバッテリーから煙があがり、全線で一時運転見合わせに。車内では、モバイルバッテリーで充電しないように呼びかける事態になっています。\n航空機でも、今年4月から、モバイルバッテリーの持ち込みを1人2個までに制限。機内での充電は禁止されました。ルール変更は、バスやフェリーなどほかの交通機関でも…。\nでは、私たちはどうやって充電すればよいのでしょうか？気を付けたいのが、こちらの3つの注意点です。\n▽かばんの中など熱のこもる場所で充電しない！\n▽直射日光が当たる場所や車内などに放置しない！\n▽落下など強い衝撃を与えない！\n夏場はいつも以上に、電池の減り具合に気を付けましょう。", "zh": "我們用1分鐘簡明解說新聞。本次主題：「行動電源在移動途中該怎麼充電？」（消費者廳負責記者 佐佐木萌）\n行動電源起火事故接連發生，特別需要注意氣溫升高的夏季。其實鋰離子電池有不耐熱的特性，因此事故集中發生。\n6月東急東橫線也發生行動電源冒煙，全線一度暫停行駛，車內呼籲乘客不要使用行動電源充電。飛機自今年4月起限制每人最多攜帶2個並禁止機內充電，公車、渡輪等其他交通工具也有新規。\n三點注意事項：\n・不要在包包內等容易悶熱的地方充電！\n・不要放置在陽光直射處或車內！\n・不要讓它掉落或受到強烈撞擊！\n夏季請比平時更加留意電池電量的消耗情況。", "extraHtml": "\n        <div class=\"handout-section\">\n          <h4>重點單字與句型<\/h4>\n          <table class=\"handout-table\">\n            <thead><tr><th>語彙・句型<\/th><th>讀音<\/th><th>中文解析<\/th><\/tr><\/thead>\n            <tbody>\n              <tr><td>発火事故<\/td><td>はっかじこ<\/td><td>起火事故<\/td><\/tr>\n              <tr><td>相次ぐ<\/td><td>あいつぐ<\/td><td>接連發生<\/td><\/tr>\n              <tr><td>一時運転見合わせ<\/td><td>いちじうんてんみあわせ<\/td><td>暫時停止行駛／營運<\/td><\/tr>\n              <tr><td>持ち込み<\/td><td>もちこみ<\/td><td>攜帶（物品進入）<\/td><\/tr>\n              <tr><td>直射日光<\/td><td>ちょくしゃにっこう<\/td><td>陽光直射<\/td><\/tr>\n              <tr><td>放置する / 衝撃<\/td><td>ほうちする / しょうげき<\/td><td>放置不管 / 撞擊<\/td><\/tr>\n              <tr><td>減り具合<\/td><td>へりぐあい<\/td><td>消耗狀況、減少程度<\/td><\/tr>\n              <tr><td>熱に弱い / 熱のこもる<\/td><td>ねつによわい / こもる<\/td><td>不耐熱 / 容易積熱悶熱<\/td><\/tr>\n              <tr><td>〜までに制限 / いつも以上に<\/td><td>—<\/td><td>限制在……以內 / 比平時更加<\/td><\/tr>\n            <\/tbody>\n          <\/table>\n        <\/div>\n        "}, "tabL13": {"title": "第 13 課：サントリーHD不正アクセス被害 10万人超の個人情報漏えい", "jp": "サントリーホールディングスは第三者からの不正アクセスを受け、10万人以上の個人情報が漏えいしたことを発表しました。11月1日までに漏えいが確認されたのは、グループや取引先の企業の従業員などの氏名やメールアドレス、電話番号といった個人情報で、クレジットカードなどの情報は含まれていないとしています。\n家電量販店大手「ノジマ」はECサイトの管理システムに不正アクセスを受け、氏名やログインIDなどの会員情報、約700万件が流出したことを発表しました。こちらもクレジットカードなどの情報は含まれていないということです。\nまた、メール配信サービスを手掛ける「アララ」によりますと、不正アクセスを受け、約7700万件のメールアドレスが流出したということです。さらに、10月28日から30日にかけて、クレジットカード会社になりすました詐欺メールがアララのサーバーを利用して最大713万通送信されていたことを明らかにし、現在サービスを停止しています。", "zh": "三得利控股公司表示遭第三方不正存取，造成超過10萬人個人資料外洩。截至11月1日確認外洩的包括集團及交易對象企業員工等人的姓名、電子郵件、電話號碼等，不包含信用卡資訊。\n大型家電量販業者「Nojima」電商管理系統遭不正存取，約700萬筆會員資料外流，同樣不含信用卡資訊。\n此外，經營郵件發送服務的「Arara」表示遭不正存取，約7,700萬筆電子郵件地址外流；並揭露10月28日至30日期間有人利用其伺服器冒充信用卡公司寄出最多713萬封詐騙郵件，目前已暫停服務。", "extraHtml": "\n        <div class=\"handout-section\">\n          <h4>重點單字與句型<\/h4>\n          <table class=\"handout-table\">\n            <thead><tr><th>語彙・句型<\/th><th>讀音<\/th><th>中文解析<\/th><\/tr><\/thead>\n            <tbody>\n              <tr><td>不正アクセス<\/td><td>ふせいアクセス<\/td><td>未經授權的存取（非法入侵）<\/td><\/tr>\n              <tr><td>漏えい / 流出<\/td><td>ろうえい / りゅうしゅつ<\/td><td>外洩、洩漏 / 流出<\/td><\/tr>\n              <tr><td>取引先 / 従業員<\/td><td>とりひきさき / じゅうぎょういん<\/td><td>交易對象、往來客戶 / 員工<\/td><\/tr>\n              <tr><td>手掛ける<\/td><td>てがける<\/td><td>從事、經營、負責<\/td><\/tr>\n              <tr><td>なりすます<\/td><td>なりすます<\/td><td>冒充、假扮成某機構或個人<\/td><\/tr>\n              <tr><td>詐欺メール<\/td><td>さぎメール<\/td><td>詐騙郵件<\/td><\/tr>\n              <tr><td>明らかにする<\/td><td>あきらかにする<\/td><td>查明、揭露、明確說明<\/td><\/tr>\n              <tr><td>〜までに / 〜にかけて<\/td><td>—<\/td><td>截至……前 / 從……到……期間<\/td><\/tr>\n              <tr><td>〜といった / 〜ていた(受身)<\/td><td>—<\/td><td>像……這類 / 當時曾被持續……<\/td><\/tr>\n            <\/tbody>\n          <\/table>\n        <\/div>\n        "}, "tabL14": {"title": "第 14 課：室蘭 “鉄の町”を望む神社で紅葉が見頃", "jp": "室蘭市の高台にある神社でヤマモミジやドウダンツツジなどの木々が紅葉し、見頃を迎えています。室蘭市の本輪西八幡神社は、市内を見渡せる高台にあり、“鉄のまち室蘭”の工場群や室蘭港などを眺めることができます。境内では、自生するヤマモミジや、25年ほど前に氏子らによって植えられたドウダンツツジが毎年10月下旬から11月中旬にかけて色づきます。\nことしも、今の時期、見頃を迎えていて、黄色やオレンジ色に色づいたヤマモミジの葉が静かに風に揺れていて深まりゆく秋を感じさせます。宮司の中島英司さんは「今ちょうど黄色、オレンジ色、赤色のグラデーションがすばらしい時期なので見に来てほしいです」と話していました。神社によりますと、ヤマモミジは今週いっぱいくらいが見頃で、ドウダンツツジは来週末ごろまで楽しめる見通しだということです。", "zh": "位於室蘭市高台上的神社裡，山楓和燈台杜鵑等樹木正值紅葉最佳觀賞期。室蘭市的本輪西八幡神社座落於可眺望市區的高台，可以欣賞「鐵之城室蘭」的工廠群及室蘭港等景色。\n神社境內自然生長的山楓，以及約25年前由神社信眾種下的燈台杜鵑，每年從10月下旬至11月中旬逐漸轉色。今年此時也正值最佳觀賞期，黃色與橘色的山楓葉靜靜隨風搖曳，讓人感受到秋意漸深。\n宮司中島英司先生表示：「現在正好是黃色、橘色與紅色交織成美麗漸層的時節，希望大家能來欣賞。」據神社表示，山楓預計本週左右仍是最佳觀賞期，燈台杜鵑則預計可欣賞到下週末左右。", "extraHtml": "\n        <div class=\"handout-section\">\n          <h4>重點單字與 N2/N1 文法<\/h4>\n          <table class=\"handout-table\">\n            <thead><tr><th>語彙・句型<\/th><th>讀音<\/th><th>中文解析<\/th><\/tr><\/thead>\n            <tbody>\n              <tr><td>高台<\/td><td>たかだい<\/td><td>高地、高台<\/td><\/tr>\n              <tr><td>見頃（を迎える）<\/td><td>みごろ<\/td><td>最佳觀賞期（迎來最佳觀賞期）<\/td><\/tr>\n              <tr><td>見渡す（見渡せる）<\/td><td>みわたす<\/td><td>眺望、俯瞰（可能形：可以眺望）<\/td><\/tr>\n              <tr><td>境内<\/td><td>けいだい<\/td><td>神社或寺院的院內<\/td><\/tr>\n              <tr><td>自生する<\/td><td>じせいする<\/td><td>自然生長、野生生長<\/td><\/tr>\n              <tr><td>氏子<\/td><td>うじこ<\/td><td>氏子、守護神社的信眾<\/td><\/tr>\n              <tr><td>色づく<\/td><td>いろづく<\/td><td>轉色、染上秋色<\/td><\/tr>\n              <tr><td>宮司<\/td><td>ぐうじ<\/td><td>神社的主持神職人員<\/td><\/tr>\n              <tr><td>見通し<\/td><td>みとおし<\/td><td>預測、預期<\/td><\/tr>\n              <tr><td>深まりゆく / 感じさせる<\/td><td>ふかまりゆく / かんじさせる<\/td><td>逐漸深濃的 / 讓人感受到（使役）<\/td><\/tr>\n              <tr><td>〜によって / 今週いっぱい<\/td><td>—<\/td><td>由……（被動動作主）/ 直到本週結束<\/td><\/tr>\n            <\/tbody>\n          <\/table>\n        <\/div>\n        "}};
+
+    const QUESTION_BY_ID = new Map(QUESTION_BANK.map(q => [q.id, q]));
+    const STORAGE_KEY = "news_jp_final_v2_state";
+
+    const LESSON_LABELS = {
+      L7: "第7課", L8: "第8課", L9: "第9課", L10: "第10課",
+      L11: "第11課", L12: "第12課", L13: "第13課", L14: "第14課"
+    };
+
+    /* ========================================================================
+       2. 應用程式狀態與自動存檔 (localStorage)
+       ======================================================================== */
+    const state = {
+      sourceMode: "all",       // all | original | new | mistakes
+      scopeFilter: "all",      // all | exam789 | exam1013 | lesson11ex | L7..L14
+      typeFilter: "all",       // all | QUIZ | FLASHCARD | CLOZE
+      shuffleQuestions: false,
+      shuffleOptions: true,    // 預設開啟選項洗牌
+
+      savedMistakes: new Set(),
+
+      queue: [],               // [{ id, isRequeued }]
+      initialTotal: 0,
+      currentIndex: 0,
+      masteredIds: new Set(),
+      sessionMistakeIds: new Set(),
+      firstAttemptDone: new Set(),
+      firstAttemptCorrect: 0,
+
+      quizLocked: false,
+      currentRenderedOptions: [],
+      cardFlipped: false
+    };
+
+    function saveToStorage() {
+      try {
+        const payload = {
+          sourceMode: state.sourceMode,
+          scopeFilter: state.scopeFilter,
+          typeFilter: state.typeFilter,
+          shuffleQuestions: state.shuffleQuestions,
+          shuffleOptions: state.shuffleOptions,
+          savedMistakes: Array.from(state.savedMistakes),
+          queue: state.queue,
+          initialTotal: state.initialTotal,
+          currentIndex: state.currentIndex,
+          masteredIds: Array.from(state.masteredIds),
+          sessionMistakeIds: Array.from(state.sessionMistakeIds),
+          firstAttemptDone: Array.from(state.firstAttemptDone),
+          firstAttemptCorrect: state.firstAttemptCorrect
+        };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+      } catch (e) {
+        // 忽略無痕模式或空間限制錯誤
+      }
+    }
+
+    function loadFromStorage() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return false;
+        const data = JSON.parse(raw);
+        if (!data || !Array.isArray(data.queue)) return false;
+
+        state.sourceMode = data.sourceMode || "all";
+        state.scopeFilter = data.scopeFilter || "all";
+        state.typeFilter = data.typeFilter || "all";
+        state.shuffleQuestions = Boolean(data.shuffleQuestions);
+        state.shuffleOptions = data.shuffleOptions !== undefined ? Boolean(data.shuffleOptions) : true;
+        state.savedMistakes = new Set((data.savedMistakes || []).filter(id => QUESTION_BY_ID.has(id)));
+        state.queue = data.queue.filter(entry => entry && QUESTION_BY_ID.has(entry.id));
+        state.initialTotal = data.initialTotal || state.queue.length;
+        state.currentIndex = Math.min(data.currentIndex || 0, state.queue.length);
+        state.masteredIds = new Set((data.masteredIds || []).filter(id => QUESTION_BY_ID.has(id)));
+        state.sessionMistakeIds = new Set((data.sessionMistakeIds || []).filter(id => QUESTION_BY_ID.has(id)));
+        state.firstAttemptDone = new Set((data.firstAttemptDone || []).filter(id => QUESTION_BY_ID.has(id)));
+        state.firstAttemptCorrect = data.firstAttemptCorrect || 0;
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    /* ========================================================================
+       3. 日文語音朗讀 (Web Speech API)
+       ======================================================================== */
+    const hasTTS = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+    if (!hasTTS) {
+      document.body.classList.add("no-tts");
+    }
+
+    let currentTTSBtn = null;
+
+    function stopSpeech() {
+      if (!hasTTS) return;
+      window.speechSynthesis.cancel();
+      if (currentTTSBtn) {
+        currentTTSBtn.classList.remove("speaking");
+        currentTTSBtn = null;
+      }
+    }
+
+    function speakJP(text, btnEl) {
+      if (!hasTTS || !text) return;
+      const wasSame = currentTTSBtn === btnEl && window.speechSynthesis.speaking;
+      stopSpeech();
+      if (wasSame) return;
+
+      const cleanText = text
+        .replace(/【|】/g, "")
+        .replace(/（[^）]*）/g, "")
+        .replace(/\([^)]*\)/g, "")
+        .trim();
+      if (!cleanText) return;
+
+      const utter = new SpeechSynthesisUtterance(cleanText);
+      utter.lang = "ja-JP";
+      utter.rate = 0.94;
+      const voices = window.speechSynthesis.getVoices();
+      const jaVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("ja"));
+      if (jaVoice) utter.voice = jaVoice;
+
+      if (btnEl) {
+        currentTTSBtn = btnEl;
+        btnEl.classList.add("speaking");
+      }
+      utter.onend = () => {
+        if (btnEl) btnEl.classList.remove("speaking");
+        if (currentTTSBtn === btnEl) currentTTSBtn = null;
+      };
+      utter.onerror = () => {
+        if (btnEl) btnEl.classList.remove("speaking");
+        if (currentTTSBtn === btnEl) currentTTSBtn = null;
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    /* ========================================================================
+       4. 篩選與洗牌工具函式
+       ======================================================================== */
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function getFilteredQuestions() {
+      return QUESTION_BANK.filter(q => {
+        if (state.sourceMode === "original" && q.sourceType !== "original") return false;
+        if (state.sourceMode === "new" && q.sourceType !== "new") return false;
+        if (state.sourceMode === "mistakes" && !state.savedMistakes.has(q.id)) return false;
+
+        if (state.scopeFilter !== "all") {
+          if (["exam789", "exam1013", "lesson11ex"].includes(state.scopeFilter)) {
+            if (q.examGroup !== state.scopeFilter) return false;
+          } else {
+            if (q.lesson !== state.scopeFilter) return false;
+          }
+        }
+
+        if (state.typeFilter !== "all" && q.type !== state.typeFilter) return false;
+        return true;
+      });
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatHighlight(text) {
+      return escapeHtml(text).replace(/【(.+?)】/g, '<span class="src-hl">$1</span>');
+    }
+
+    function buildSourceRefHtml(item) {
+      if (!item.sourceRef) return "";
+      const lessonName = LESSON_LABELS[item.sourceRef.lesson] || item.sourceRef.lesson;
+      return `
+        <details class="source-ref-details">
+          <summary>📖 查看本題原文出處（${lessonName}）</summary>
+          <div class="source-ref-body">
+            <div class="source-ref-jp">${formatHighlight(item.sourceRef.jp)}</div>
+            <div class="source-ref-zh">${escapeHtml(item.sourceRef.zh)}</div>
+          </div>
+        </details>
+      `;
+    }
+
+    function buildPassageHtml(item) {
+      if (!item.passageKey || !PASSAGES[item.passageKey]) return "";
+      const p = PASSAGES[item.passageKey];
+      return `
+        <details class="passage-details" open>
+          <summary>📰 ${escapeHtml(p.title)}</summary>
+          <div class="passage-body">
+            <div class="passage-tools">
+              <span style="font-size:0.78rem;color:var(--text-secondary);">日文閱讀短文</span>
+              <button type="button" class="tts-btn" data-tts-passage="${item.passageKey}">🔊 朗讀短文</button>
+            </div>
+            <div>${escapeHtml(p.jp)}</div>
+          </div>
+        </details>
+      `;
+    }
+
+    /* ========================================================================
+       5. DOM 參照與 UI 同步
+       ======================================================================== */
+    const progressTextEl = document.getElementById("progressText");
+    const requeuePillEl = document.getElementById("requeuePill");
+    const scorePillEl = document.getElementById("scorePill");
+    const progressBarFillEl = document.getElementById("progressBarFill");
+    const stageCardEl = document.getElementById("stageCard");
+
+    const sourcePillsEl = document.getElementById("sourcePills");
+    const scopeSelectEl = document.getElementById("scopeSelect");
+    const typeSelectEl = document.getElementById("typeSelect");
+    const toggleShuffleQEl = document.getElementById("toggleShuffleQ");
+    const toggleShuffleOptEl = document.getElementById("toggleShuffleOpt");
+    const btnClearMistakesEl = document.getElementById("btnClearMistakes");
+
+    const handoutModalEl = document.getElementById("handoutModal");
+    const handoutTabsEl = document.getElementById("handoutTabs");
+    const handoutBodyEl = document.getElementById("handoutBody");
+    const overviewModalEl = document.getElementById("overviewModal");
+    const overviewTitleEl = document.getElementById("overviewTitle");
+    const overviewBodyEl = document.getElementById("overviewBody");
+
+    function syncFilterControlsUI() {
+      document.getElementById("cntAll").textContent = QUESTION_BANK.length;
+      document.getElementById("cntOrig").textContent = QUESTION_BANK.filter(q => q.sourceType === "original").length;
+      document.getElementById("cntNew").textContent = QUESTION_BANK.filter(q => q.sourceType === "new").length;
+      document.getElementById("cntMistakes").textContent = state.savedMistakes.size;
+
+      sourcePillsEl.querySelectorAll(".source-pill").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.source === state.sourceMode);
+      });
+
+      scopeSelectEl.value = state.scopeFilter;
+      typeSelectEl.value = state.typeFilter;
+
+      toggleShuffleQEl.classList.toggle("active", state.shuffleQuestions);
+      toggleShuffleQEl.setAttribute("aria-checked", String(state.shuffleQuestions));
+
+      toggleShuffleOptEl.classList.toggle("active", state.shuffleOptions);
+      toggleShuffleOptEl.setAttribute("aria-checked", String(state.shuffleOptions));
+
+      btnClearMistakesEl.style.display = state.savedMistakes.size > 0 ? "inline-flex" : "none";
+    }
+
+    function updateProgressBar() {
+      const total = state.initialTotal;
+      const masteredCount = state.masteredIds.size;
+      const pct = total > 0 ? Math.min(100, Math.round((masteredCount / total) * 100)) : 0;
+
+      if (total === 0) {
+        progressTextEl.textContent = "目前篩選無題目";
+        scorePillEl.textContent = "🎯 已掌握 0 / 0 (0%)";
+        progressBarFillEl.style.width = "0%";
+        requeuePillEl.classList.remove("visible");
+        return;
+      }
+
+      if (state.currentIndex < state.queue.length) {
+        const curEntry = state.queue[state.currentIndex];
+        const tag = curEntry.isRequeued ? "（隊尾重測）" : "";
+        progressTextEl.textContent = `進度：第 ${state.currentIndex + 1} / ${state.queue.length} 題 ${tag}`;
+      } else {
+        progressTextEl.textContent = `本輪完成：共 ${total} 題`;
+      }
+
+      scorePillEl.textContent = `🎯 已掌握 ${masteredCount} / ${total} (${pct}%)`;
+      progressBarFillEl.style.width = `${pct}%`;
+
+      const remainingRequeued = state.queue.slice(state.currentIndex).filter(e => e.isRequeued).length;
+      if (remainingRequeued > 0) {
+        requeuePillEl.textContent = `🔁 待重測：${remainingRequeued}`;
+        requeuePillEl.classList.add("visible");
+      } else {
+        requeuePillEl.classList.remove("visible");
+      }
+    }
+
+    function startSession(customQuestionIds = null) {
+      stopSpeech();
+      let list = customQuestionIds
+        ? customQuestionIds.map(id => QUESTION_BY_ID.get(id)).filter(Boolean)
+        : getFilteredQuestions();
+
+      if (state.shuffleQuestions) {
+        list = shuffleArray(list);
+      }
+
+      state.queue = list.map(q => ({ id: q.id, isRequeued: false }));
+      state.initialTotal = state.queue.length;
+      state.currentIndex = 0;
+      state.masteredIds.clear();
+      state.sessionMistakeIds.clear();
+      state.firstAttemptDone.clear();
+      state.firstAttemptCorrect = 0;
+      state.quizLocked = false;
+      state.cardFlipped = false;
+
+      syncFilterControlsUI();
+      saveToStorage();
+      renderStage();
+    }
+
+    /* ========================================================================
+       6. 主舞台渲染器 (QUIZ / FLASHCARD / CLOZE / SUMMARY / EMPTY)
+       ======================================================================== */
+    function renderStage() {
+      syncFilterControlsUI();
+      updateProgressBar();
+
+      if (state.queue.length === 0) {
+        renderEmptyState();
+        return;
+      }
+
+      if (state.currentIndex >= state.queue.length) {
+        renderSummary();
+        return;
+      }
+
+      const entry = state.queue[state.currentIndex];
+      const item = QUESTION_BY_ID.get(entry.id);
+      if (!item) {
+        advanceNext();
+        return;
+      }
+
+      state.quizLocked = false;
+      state.cardFlipped = false;
+
+      if (item.type === "QUIZ") {
+        renderQuiz(item, entry.isRequeued);
+      } else if (item.type === "FLASHCARD") {
+        renderFlashcard(item, entry.isRequeued);
+      } else if (item.type === "CLOZE") {
+        renderCloze(item, entry.isRequeued);
+      }
+
+      // 綁定本卡片內朗讀按鈕
+      stageCardEl.querySelectorAll("[data-tts-text]").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          speakJP(btn.dataset.ttsText, btn);
+        });
+      });
+      stageCardEl.querySelectorAll("[data-tts-passage]").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const p = PASSAGES[btn.dataset.ttsPassage];
+          if (p) speakJP(p.jp, btn);
+        });
+      });
+    }
+
+    function buildHeaderBadges(item, isRequeued) {
+      const sourceChip = item.sourceType === "original"
+        ? `<span class="tag-chip tag-source-orig">🔥 小考原題</span>`
+        : `<span class="tag-chip tag-source-new">✨ 原文延伸新題</span>`;
+      const redChip = item.redCorrection
+        ? `<span class="tag-chip tag-redpen">✏️ 紅筆訂正</span>`
+        : "";
+      const reqChip = isRequeued
+        ? `<span class="tag-chip tag-requeue">🔁 隊尾重測</span>`
+        : "";
+      const ttsHtml = item.ttsText
+        ? `<button type="button" class="tts-btn" data-tts-text="${escapeHtml(item.ttsText)}">🔊 朗讀</button>`
+        : "";
+
+      return `
+        <div class="card-badges-row">
+          <div class="badges-left">
+            ${sourceChip}
+            <span class="tag-chip tag-topic">${escapeHtml(item.topic)}</span>
+            ${redChip}
+            ${reqChip}
+          </div>
+          ${ttsHtml}
+        </div>
+      `;
+    }
+
+    // --- A. 選擇題 QUIZ ---
+    function renderQuiz(item, isRequeued) {
+      const letters = ["A", "B", "C", "D", "E"];
+      let optObjects = item.options.map((text, origIdx) => ({ text, origIdx }));
+      if (state.shuffleOptions) {
+        optObjects = shuffleArray(optObjects);
+      }
+      state.currentRenderedOptions = optObjects;
+
+      const optsHtml = optObjects.map((o, displayIdx) => `
+        <button type="button" class="quiz-opt-btn" data-display-idx="${displayIdx}">
+          <span class="opt-left">
+            <span class="opt-letter">${letters[displayIdx]}</span>
+            <span>${escapeHtml(o.text)}</span>
+          </span>
+          <span class="opt-status"></span>
+        </button>
+      `).join("");
+
+      stageCardEl.innerHTML = `
+        ${buildHeaderBadges(item, isRequeued)}
+        ${buildPassageHtml(item)}
+        <div class="quiz-question">${item.question}</div>
+        <div class="quiz-options">${optsHtml}</div>
+        <div id="quizFeedbackZone"></div>
+        <div class="action-bar" id="quizActionBar" style="display:none;">
+          <button type="button" class="btn-lg btn-primary" id="btnNextQ">下一題 ➔</button>
+        </div>
+      `;
+
+      stageCardEl.querySelectorAll(".quiz-opt-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          handleQuizPick(parseInt(btn.dataset.displayIdx, 10), item);
+        });
+      });
+    }
+
+    function handleQuizPick(displayIdx, item) {
+      if (state.quizLocked) return;
+      state.quizLocked = true;
+
+      const letters = ["A", "B", "C", "D", "E"];
+      const picked = state.currentRenderedOptions[displayIdx];
+      const isCorrect = picked.origIdx === item.answerIndex;
+      const correctDisplayIdx = state.currentRenderedOptions.findIndex(o => o.origIdx === item.answerIndex);
+
+      if (!state.firstAttemptDone.has(item.id)) {
+        state.firstAttemptDone.add(item.id);
+        if (isCorrect) {
+          state.firstAttemptCorrect++;
+        }
+      }
+
+      if (isCorrect) {
+        state.masteredIds.add(item.id);
+      } else {
+        // 修正舊版邏輯：答錯不計入已掌握，排入隊尾重測並自動寫入錯題本
+        state.sessionMistakeIds.add(item.id);
+        state.savedMistakes.add(item.id);
+        state.queue.push({ id: item.id, isRequeued: true });
+      }
+
+      saveToStorage();
+      syncFilterControlsUI();
+      updateProgressBar();
+
+      stageCardEl.querySelectorAll(".quiz-opt-btn").forEach(btn => {
+        btn.disabled = true;
+        const dIdx = parseInt(btn.dataset.displayIdx, 10);
+        const stEl = btn.querySelector(".opt-status");
+        if (dIdx === correctDisplayIdx) {
+          btn.classList.add("correct");
+          stEl.textContent = "⭕ 正確";
+        } else if (dIdx === displayIdx && !isCorrect) {
+          btn.classList.add("wrong");
+          stEl.textContent = "❌ 錯誤";
+        } else {
+          btn.classList.add("dimmed");
+        }
+      });
+
+      const fbZone = document.getElementById("quizFeedbackZone");
+      fbZone.innerHTML = `
+        <div class="feedback-box ${isCorrect ? "correct-fb" : "wrong-fb"}">
+          <div class="fb-title" style="color:${isCorrect ? "#34d399" : "#f87171"};">
+            ${isCorrect ? "✅ 答對了！" : "❌ 答錯了！已排入隊尾重測並加入「我的錯題」"}
+          </div>
+          <div class="fb-ans">標準答案：(${letters[correctDisplayIdx]}) ${escapeHtml(item.options[item.answerIndex])}</div>
+          <div class="fb-note">📖 解析：${escapeHtml(item.explanation)}</div>
+          ${buildSourceRefHtml(item)}
+        </div>
+      `;
+
+      const actionBar = document.getElementById("quizActionBar");
+      let extraBtn = "";
+      if (isCorrect && state.sourceMode === "mistakes" && state.savedMistakes.has(item.id)) {
+        extraBtn = `<button type="button" class="btn-lg btn-remove-mistake" id="btnRemoveOneMistake">✅ 移出錯題本</button>`;
+      }
+      actionBar.innerHTML = `${extraBtn}<button type="button" class="btn-lg btn-primary" id="btnNextQ">下一題 ➔</button>`;
+      actionBar.style.display = "flex";
+
+      const remBtn = document.getElementById("btnRemoveOneMistake");
+      if (remBtn) {
+        remBtn.addEventListener("click", () => {
+          state.savedMistakes.delete(item.id);
+          saveToStorage();
+          syncFilterControlsUI();
+          remBtn.textContent = "已移出錯題本";
+          remBtn.disabled = true;
+        });
+      }
+      document.getElementById("btnNextQ").addEventListener("click", advanceNext);
+    }
+
+    // --- B. 3D 翻牌卡 FLASHCARD ---
+    function renderFlashcard(item, isRequeued) {
+      const noteClass = item.redCorrection ? "fc-back-note redpen" : "fc-back-note";
+      const removeBtnHtml = state.sourceMode === "mistakes" && state.savedMistakes.has(item.id)
+        ? `<button type="button" class="btn-lg btn-remove-mistake" id="btnFcRemoveMistake">✅ 已會・移出錯題本</button>`
+        : "";
+
+      stageCardEl.innerHTML = `
+        ${buildHeaderBadges(item, isRequeued)}
+        ${buildPassageHtml(item)}
+        <div class="flashcard-scene" id="fcScene" title="點擊卡片翻面">
+          <div class="flashcard-inner">
+            <div class="flashcard-face flashcard-front">
+              <span class="face-top-label">${escapeHtml(item.frontLabel || "FRONT・題目")}</span>
+              <span class="face-top-pill">${escapeHtml(item.target || "翻牌自測")}</span>
+              <div class="fc-front-text">${escapeHtml(item.front)}</div>
+              <span class="face-flip-hint">👆 點擊卡片（或空白鍵）翻面查看答案</span>
+            </div>
+            <div class="flashcard-face flashcard-back">
+              <span class="face-top-label" style="color:#93c5fd;">BACK・標準答案</span>
+              <div class="fc-back-main">${escapeHtml(item.backMain)}</div>
+              ${item.backSub ? `<div class="fc-back-sub">${escapeHtml(item.backSub)}</div>` : ""}
+              ${item.note ? `<div class="${noteClass}">${escapeHtml(item.note)}</div>` : ""}
+              <span class="face-flip-hint">👆 再次點擊翻回正面</span>
+            </div>
+          </div>
+        </div>
+        ${buildSourceRefHtml(item)}
+        <div class="action-bar">
+          <button type="button" class="btn-lg btn-unfamiliar" id="btnSelfUnfamiliar">❌ 還不熟（排隊尾重測）</button>
+          <button type="button" class="btn-lg btn-mastered" id="btnSelfMastered">⭕ 已掌握（下一張）</button>
+          ${removeBtnHtml}
+        </div>
+      `;
+
+      const sceneEl = document.getElementById("fcScene");
+      sceneEl.addEventListener("click", () => {
+        state.cardFlipped = !state.cardFlipped;
+        sceneEl.classList.toggle("is-flipped", state.cardFlipped);
+      });
+
+      document.getElementById("btnSelfUnfamiliar").addEventListener("click", () => handleSelfEval(item, false));
+      document.getElementById("btnSelfMastered").addEventListener("click", () => handleSelfEval(item, true));
+
+      const remBtn = document.getElementById("btnFcRemoveMistake");
+      if (remBtn) {
+        remBtn.addEventListener("click", () => {
+          state.savedMistakes.delete(item.id);
+          handleSelfEval(item, true);
+        });
+      }
+    }
+
+    // --- C. 遮罩填空 CLOZE ---
+    function renderCloze(item, isRequeued) {
+      const formattedQ = escapeHtml(item.question).replace(/\{\{(.+?)\}\}/g, (_, ans) => {
+        return `<button type="button" class="spoiler-btn" title="點擊揭曉">${ans}</button>`;
+      });
+      const removeBtnHtml = state.sourceMode === "mistakes" && state.savedMistakes.has(item.id)
+        ? `<button type="button" class="btn-lg btn-remove-mistake" id="btnClozeRemoveMistake">✅ 已會・移出錯題本</button>`
+        : "";
+
+      stageCardEl.innerHTML = `
+        ${buildHeaderBadges(item, isRequeued)}
+        ${item.promptHint ? `<div class="cloze-prompt-hint">💡 ${escapeHtml(item.promptHint)}</div>` : ""}
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px;flex-wrap:wrap;">
+          <span style="font-size:0.82rem;color:var(--text-secondary);">👇 點擊遮罩方塊揭曉標準答案</span>
+          <button type="button" class="subtle-btn" id="btnRevealAll">👁️ 揭曉答案</button>
+        </div>
+        <div class="cloze-box">${formattedQ}</div>
+        <div id="clozeFb" class="feedback-box" style="display:none;">
+          <div class="fb-ans">✔ 標準答案：${escapeHtml(item.answer)}</div>
+          ${item.note ? `<div class="fb-note" style="${item.redCorrection ? "color:#fecaca;" : ""}">${escapeHtml(item.note)}</div>` : ""}
+          ${buildSourceRefHtml(item)}
+        </div>
+        <div class="action-bar">
+          <button type="button" class="btn-lg btn-unfamiliar" id="btnSelfUnfamiliar">❌ 還不熟（排隊尾重測）</button>
+          <button type="button" class="btn-lg btn-mastered" id="btnSelfMastered">⭕ 已掌握（下一題）</button>
+          ${removeBtnHtml}
+        </div>
+      `;
+
+      const spoilers = stageCardEl.querySelectorAll(".spoiler-btn");
+      const fbEl = document.getElementById("clozeFb");
+      const revealAll = () => {
+        spoilers.forEach(b => b.classList.add("revealed"));
+        fbEl.style.display = "block";
+      };
+
+      spoilers.forEach(btn => {
+        btn.addEventListener("click", () => {
+          btn.classList.add("revealed");
+          if (Array.from(spoilers).every(b => b.classList.contains("revealed"))) {
+            fbEl.style.display = "block";
+          }
+        });
+      });
+
+      document.getElementById("btnRevealAll").addEventListener("click", revealAll);
+      document.getElementById("btnSelfUnfamiliar").addEventListener("click", () => handleSelfEval(item, false));
+      document.getElementById("btnSelfMastered").addEventListener("click", () => handleSelfEval(item, true));
+
+      const remBtn = document.getElementById("btnClozeRemoveMistake");
+      if (remBtn) {
+        remBtn.addEventListener("click", () => {
+          state.savedMistakes.delete(item.id);
+          handleSelfEval(item, true);
+        });
+      }
+    }
+
+    function handleSelfEval(item, isMastered) {
+      if (!state.firstAttemptDone.has(item.id)) {
+        state.firstAttemptDone.add(item.id);
+        if (isMastered) state.firstAttemptCorrect++;
+      }
+
+      if (isMastered) {
+        state.masteredIds.add(item.id);
+      } else {
+        state.sessionMistakeIds.add(item.id);
+        state.savedMistakes.add(item.id);
+        state.queue.push({ id: item.id, isRequeued: true });
+      }
+      advanceNext();
+    }
+
+    function advanceNext() {
+      stopSpeech();
+      state.currentIndex++;
+      saveToStorage();
+      renderStage();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // --- D. 空狀態 ---
+    function renderEmptyState() {
+      const isMistakeMode = state.sourceMode === "mistakes";
+      stageCardEl.innerHTML = `
+        <div class="empty-state">
+          <div style="font-size:2.4rem;margin-bottom:10px;">${isMistakeMode ? "🎉" : "🔍"}</div>
+          <h3 style="font-size:1.1rem;font-weight:800;margin-bottom:6px;">
+            ${isMistakeMode ? "目前錯題本是空的！" : "這個篩選條件下沒有符合的題目"}
+          </h3>
+          <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:18px;">
+            ${isMistakeMode ? "太強了！答錯或標記「還不熟」的題目會自動收錄到這裡。" : "試著切換其他課別或選擇「全部題型」看看。"}
+          </p>
+          <button type="button" class="btn-lg btn-primary" id="btnBackAll" style="max-width:260px;">
+            🔥 回到全範圍刷題
+          </button>
+        </div>
+      `;
+      document.getElementById("btnBackAll").addEventListener("click", () => {
+        state.sourceMode = "all";
+        state.scopeFilter = "all";
+        state.typeFilter = "all";
+        startSession();
+      });
+    }
+
+    // --- E. 結算面板 ---
+    function renderSummary() {
+      const total = state.initialTotal || 1;
+      const accuracy = Math.round((state.firstAttemptCorrect / total) * 100);
+      const mistakes = Array.from(state.sessionMistakeIds).map(id => QUESTION_BY_ID.get(id)).filter(Boolean);
+
+      let mistakeSection = "";
+      if (mistakes.length === 0) {
+        mistakeSection = `
+          <div style="text-align:center;padding:24px 14px;background:var(--success-soft);border:1px solid var(--success-border);border-radius:var(--radius-md);margin-bottom:18px;">
+            <div style="font-size:2rem;margin-bottom:6px;">🏆</div>
+            <div style="font-weight:800;color:#ecfdf5;">本輪全數一次掌握，零錯題！期末考穩了！</div>
+          </div>
+        `;
+      } else {
+        const listHtml = mistakes.map(m => {
+          let qDisp = "";
+          let aDisp = "";
+          if (m.type === "QUIZ") {
+            qDisp = m.question;
+            aDisp = m.options[m.answerIndex];
+          } else if (m.type === "FLASHCARD") {
+            qDisp = `${escapeHtml(m.front)}（${escapeHtml(m.target || "")}）`;
+            aDisp = `${m.backMain}${m.backSub ? " ・ " + m.backSub : ""}`;
+          } else if (m.type === "CLOZE") {
+            qDisp = escapeHtml(m.question).replace(/\{\{(.+?)\}\}/g, "【 $1 】");
+            aDisp = m.answer;
+          }
+          return `
+            <div class="mistake-card">
+              <div style="font-size:0.74rem;color:#93c5fd;font-weight:700;margin-bottom:3px;">${escapeHtml(m.topic)}</div>
+              <div style="font-weight:700;font-size:0.95rem;margin-bottom:4px;">${qDisp}</div>
+              <div style="color:#34d399;font-weight:700;font-size:0.9rem;">✔ ${escapeHtml(aDisp)}</div>
+            </div>
+          `;
+        }).join("");
+
+        mistakeSection = `
+          <div style="font-weight:800;font-size:0.98rem;margin-bottom:10px;">📌 本輪錯題與不熟速背（${mistakes.length} 題，已存入「我的錯題」）</div>
+          <div class="mistake-list">${listHtml}</div>
+        `;
+      }
+
+      stageCardEl.innerHTML = `
+        <div class="summary-box">
+          <div class="score-ring">
+            <span class="score-num">${accuracy}%</span>
+            <span class="score-lbl">首次掌握率</span>
+          </div>
+          <h2 style="font-size:1.25rem;font-weight:800;margin-bottom:4px;">🎉 本輪複習完成！</h2>
+          <p style="font-size:0.86rem;color:var(--text-secondary);">所有隊尾重測題目皆已確實掌握</p>
+          <div class="stats-grid">
+            <div class="stat-tile"><div class="stat-v" style="color:#60a5fa;">${total}</div><div class="stat-d">本輪總題數</div></div>
+            <div class="stat-tile"><div class="stat-v" style="color:#34d399;">${state.firstAttemptCorrect}</div><div class="stat-d">首次即掌握</div></div>
+            <div class="stat-tile"><div class="stat-v" style="color:#f87171;">${mistakes.length}</div><div class="stat-d">本輪錯題數</div></div>
+          </div>
+        </div>
+        ${mistakeSection}
+        <div class="action-bar">
+          ${mistakes.length > 0 ? `<button type="button" class="btn-lg btn-unfamiliar" id="btnRetrySessionMistakes">🔥 只重測本輪錯題（${mistakes.length}題）</button>` : ""}
+          <button type="button" class="btn-lg btn-primary" id="btnRestartSame">🔄 再刷一次本範圍</button>
+        </div>
+      `;
+
+      const retryBtn = document.getElementById("btnRetrySessionMistakes");
+      if (retryBtn) {
+        retryBtn.addEventListener("click", () => startSession(mistakes.map(m => m.id)));
+      }
+      document.getElementById("btnRestartSame").addEventListener("click", () => startSession());
+    }
+
+    /* ========================================================================
+       7. 課文講義 Modal（9 分頁）與題庫速覽 Modal
+       ======================================================================== */
+    function initHandoutTabs() {
+      handoutTabsEl.innerHTML = HANDOUT_TABS.map((t, idx) => `
+        <button type="button" class="tab-btn ${idx === 0 ? "active" : ""}" data-tab="${t.key}">${escapeHtml(t.label)}</button>
+      `).join("");
+
+      handoutTabsEl.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => renderHandoutTab(btn.dataset.tab));
+      });
+    }
+
+    function renderHandoutTab(tabKey) {
+      stopSpeech();
+      const data = HANDOUT_DATA[tabKey] || HANDOUT_DATA.tabL7;
+      handoutTabsEl.querySelectorAll(".tab-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.tab === tabKey);
+      });
+
+      let html = "";
+      if (data.jp) {
+        html += `
+          <div class="handout-section">
+            <h4>
+              <span>${escapeHtml(data.title)}</span>
+              <button type="button" class="tts-btn" id="btnHandoutTTS">🔊 朗讀全文</button>
+            </h4>
+            <p style="margin-bottom:12px;white-space:pre-line;"><strong>【日文原文】</strong>\n${escapeHtml(data.jp)}</p>
+            <p style="white-space:pre-line;color:#d1d5db;"><strong>【繁體中文翻譯】</strong>\n${escapeHtml(data.zh)}</p>
+          </div>
+        `;
+      }
+      if (data.extraHtml) {
+        html += data.extraHtml;
+      }
+
+      handoutBodyEl.innerHTML = html;
+      handoutBodyEl.scrollTop = 0;
+
+      const ttsBtn = document.getElementById("btnHandoutTTS");
+      if (ttsBtn && data.jp) {
+        ttsBtn.addEventListener("click", () => speakJP(data.jp, ttsBtn));
+      }
+    }
+
+    function openOverview() {
+      const list = getFilteredQuestions();
+      overviewTitleEl.textContent = `🗂️ 當前篩選題庫速覽（共 ${list.length} 題）`;
+      if (list.length === 0) {
+        overviewBodyEl.innerHTML = `<p style="color:var(--text-secondary);text-align:center;padding:24px;">目前篩選沒有題目。</p>`;
+      } else {
+        overviewBodyEl.innerHTML = list.map((m, idx) => {
+          let qText = "";
+          let aText = "";
+          let noteText = "";
+          if (m.type === "QUIZ") {
+            qText = m.question;
+            aText = m.options[m.answerIndex];
+            noteText = m.explanation || "";
+          } else if (m.type === "FLASHCARD") {
+            qText = `${escapeHtml(m.front)} <span style="color:#93c5fd;">[${escapeHtml(m.target || "")}]</span>`;
+            aText = `${m.backMain}${m.backSub ? " — " + m.backSub : ""}`;
+            noteText = m.note || "";
+          } else if (m.type === "CLOZE") {
+            qText = escapeHtml(m.question).replace(/\{\{(.+?)\}\}/g, "<span style='color:#34d399;font-weight:800;'>[$1]</span>");
+            aText = m.answer;
+            noteText = m.note || "";
+          }
+          const srcTag = m.sourceType === "original" ? "🔥原題" : "✨新題";
+          return `
+            <div style="background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius-md);padding:11px 13px;">
+              <div style="font-size:0.74rem;color:#93c5fd;font-weight:700;margin-bottom:3px;">
+                #${idx + 1} ・ ${srcTag} ・ ${escapeHtml(m.topic)} ${m.redCorrection ? "・ ✏️紅筆訂正" : ""}
+              </div>
+              <div style="font-weight:700;font-size:0.93rem;margin-bottom:4px;">${qText}</div>
+              <div style="color:#34d399;font-size:0.88rem;font-weight:700;">✔ 答案：${escapeHtml(aText)}</div>
+              ${noteText ? `<div style="color:var(--text-secondary);font-size:0.8rem;margin-top:3px;">💡 ${escapeHtml(noteText)}</div>` : ""}
+            </div>
+          `;
+        }).join("");
+      }
+      overviewBodyEl.scrollTop = 0;
+      overviewModalEl.classList.add("open");
+    }
+
+    /* ========================================================================
+       8. 事件綁定與鍵盤快捷鍵
+       ======================================================================== */
+    sourcePillsEl.querySelectorAll(".source-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.sourceMode = btn.dataset.source;
+        startSession();
+      });
+    });
+
+    scopeSelectEl.addEventListener("change", (e) => {
+      state.scopeFilter = e.target.value;
+      startSession();
+    });
+
+    typeSelectEl.addEventListener("change", (e) => {
+      state.typeFilter = e.target.value;
+      startSession();
+    });
+
+    function toggleShuffleQ() {
+      state.shuffleQuestions = !state.shuffleQuestions;
+      startSession();
+    }
+
+    function toggleShuffleOpt() {
+      state.shuffleOptions = !state.shuffleOptions;
+      saveToStorage();
+      syncFilterControlsUI();
+      if (!state.quizLocked && state.currentIndex < state.queue.length) {
+        const cur = QUESTION_BY_ID.get(state.queue[state.currentIndex].id);
+        if (cur && cur.type === "QUIZ") renderStage();
+      }
+    }
+
+    toggleShuffleQEl.addEventListener("click", toggleShuffleQ);
+    toggleShuffleQEl.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleShuffleQ(); } });
+    toggleShuffleOptEl.addEventListener("click", toggleShuffleOpt);
+    toggleShuffleOptEl.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleShuffleOpt(); } });
+
+    document.getElementById("btnResetSession").addEventListener("click", () => startSession());
+
+    btnClearMistakesEl.addEventListener("click", () => {
+      if (!confirm("確定要清空所有已記錄的錯題本嗎？")) return;
+      state.savedMistakes.clear();
+      saveToStorage();
+      syncFilterControlsUI();
+      if (state.sourceMode === "mistakes") {
+        startSession();
+      }
+    });
+
+    document.getElementById("btnOpenHandout").addEventListener("click", () => {
+      const preferredTab = LESSON_LABELS[state.scopeFilter] ? ("tab" + state.scopeFilter) : "tabL7";
+      renderHandoutTab(HANDOUT_DATA[preferredTab] ? preferredTab : "tabL7");
+      handoutModalEl.classList.add("open");
+    });
+    document.getElementById("btnCloseHandout").addEventListener("click", () => {
+      stopSpeech();
+      handoutModalEl.classList.remove("open");
+    });
+    handoutModalEl.addEventListener("click", e => {
+      if (e.target === handoutModalEl) { stopSpeech(); handoutModalEl.classList.remove("open"); }
+    });
+
+    document.getElementById("btnOpenOverview").addEventListener("click", openOverview);
+    document.getElementById("btnCloseOverview").addEventListener("click", () => overviewModalEl.classList.remove("open"));
+    overviewModalEl.addEventListener("click", e => {
+      if (e.target === overviewModalEl) overviewModalEl.classList.remove("open");
+    });
+
+    window.addEventListener("keydown", (e) => {
+      if (handoutModalEl.classList.contains("open") || overviewModalEl.classList.contains("open")) {
+        if (e.key === "Escape") {
+          stopSpeech();
+          handoutModalEl.classList.remove("open");
+          overviewModalEl.classList.remove("open");
+        }
+        return;
+      }
+      if (["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)) return;
+      if (state.currentIndex >= state.queue.length) return;
+
+      const item = QUESTION_BY_ID.get(state.queue[state.currentIndex].id);
+      if (!item) return;
+
+      if (item.type === "FLASHCARD") {
+        if (e.code === "Space") {
+          e.preventDefault();
+          const sc = document.getElementById("fcScene");
+          if (sc) sc.click();
+        } else if (e.key === "ArrowRight" || e.key === "Enter") {
+          e.preventDefault();
+          handleSelfEval(item, true);
+        } else if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          handleSelfEval(item, false);
+        }
+      } else if (item.type === "CLOZE") {
+        if (e.code === "Space") {
+          e.preventDefault();
+          const rev = document.getElementById("btnRevealAll");
+          if (rev) rev.click();
+        } else if (e.key === "ArrowRight" || e.key === "Enter") {
+          e.preventDefault();
+          handleSelfEval(item, true);
+        } else if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          handleSelfEval(item, false);
+        }
+      } else if (item.type === "QUIZ") {
+        if (!state.quizLocked && ["1", "2", "3", "4", "5"].includes(e.key)) {
+          const idx = parseInt(e.key, 10) - 1;
+          if (state.currentRenderedOptions[idx]) handleQuizPick(idx, item);
+        } else if (state.quizLocked && (e.key === "Enter" || e.key === "ArrowRight")) {
+          e.preventDefault();
+          advanceNext();
+        }
+      }
+    });
+
+    // 初始化
+    initHandoutTabs();
+    if (loadFromStorage() && state.queue.length > 0) {
+      renderStage();
+    } else {
+      startSession();
+    }
+  </script>
+</body>
+</html>
